@@ -69,11 +69,6 @@
       "repo_id": 1002125012,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 3063,
-          "stars": 28701
-        },
-        {
           "date": "2026-11-17",
           "forks": 3061,
           "stars": 28713
@@ -148,11 +143,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1003143578,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2892,
-          "stars": 21906
-        },
         {
           "date": "2026-11-17",
           "forks": 2892,
@@ -284,11 +274,6 @@
       "repo_id": 1008713177,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 3538,
-          "stars": 30548
-        },
-        {
           "date": "2026-11-17",
           "forks": 3548,
           "stars": 30673
@@ -375,7 +360,7 @@
       "first_seen": "2026-12-14",
       "full_name": "shiyu-coder/Kronos",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1011567289,
       "snapshots": [
         {
@@ -397,6 +382,11 @@
           "date": "2026-12-20",
           "forks": 8259,
           "stars": 50308
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 8271,
+          "stars": 50395
         }
       ]
     },
@@ -408,11 +398,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1013480284,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3984,
-          "stars": 33766
-        },
         {
           "date": "2026-11-17",
           "forks": 4014,
@@ -635,7 +620,7 @@
       "first_seen": "2026-12-11",
       "full_name": "Usagi-org/ai-goofish-monitor",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1020672081,
       "snapshots": [
         {
@@ -682,6 +667,11 @@
           "date": "2026-12-20",
           "forks": 3552,
           "stars": 22498
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3564,
+          "stars": 22565
         }
       ]
     },
@@ -699,7 +689,7 @@
       "first_seen": "2026-12-12",
       "full_name": "NousResearch/hermes-agent",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1024554267,
       "snapshots": [
         {
@@ -741,6 +731,11 @@
           "date": "2026-12-20",
           "forks": 62732,
           "stars": 274598
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 62836,
+          "stars": 274894
         }
       ]
     },
@@ -752,11 +747,6 @@
       "last_seen": "2026-12-04",
       "repo_id": 1024661423,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1379,
-          "stars": 15732
-        },
         {
           "date": "2026-11-17",
           "forks": 1396,
@@ -853,11 +843,6 @@
       "repo_id": 1025856648,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 4498,
-          "stars": 42560
-        },
-        {
           "date": "2026-11-17",
           "forks": 4501,
           "stars": 42592
@@ -927,11 +912,6 @@
       "last_seen": "2026-12-05",
       "repo_id": 1028070615,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1100,
-          "stars": 14623
-        },
         {
           "date": "2026-11-17",
           "forks": 1103,
@@ -1038,11 +1018,6 @@
       "repo_id": 1031215137,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 2526,
-          "stars": 17135
-        },
-        {
           "date": "2026-11-17",
           "forks": 2530,
           "stars": 17160
@@ -1102,11 +1077,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1031912724,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 10133,
-          "stars": 154660
-        },
         {
           "date": "2026-11-17",
           "forks": 10150,
@@ -1177,11 +1147,6 @@
       "last_seen": "2026-12-18",
       "repo_id": 1032459340,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 5136,
-          "stars": 74925
-        },
         {
           "date": "2026-11-17",
           "forks": 5146,
@@ -1273,11 +1238,6 @@
       "repo_id": 1035029907,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 15755,
-          "stars": 122181
-        },
-        {
           "date": "2026-11-17",
           "forks": 15793,
           "stars": 122391
@@ -1364,13 +1324,18 @@
       "first_seen": "2026-12-20",
       "full_name": "gocolly/colly",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 105279544,
       "snapshots": [
         {
           "date": "2026-12-20",
           "forks": 1859,
           "stars": 25617
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1859,
+          "stars": 25618
         }
       ]
     },
@@ -1472,11 +1437,6 @@
       "last_seen": "2026-12-16",
       "repo_id": 1054793726,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4813,
-          "stars": 57019
-        },
         {
           "date": "2026-11-17",
           "forks": 4856,
@@ -1648,11 +1608,6 @@
       "repo_id": 106087444,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 1265,
-          "stars": 15638
-        },
-        {
           "date": "2026-11-17",
           "forks": 1267,
           "stars": 15648
@@ -1727,11 +1682,6 @@
       "repo_id": 1062458369,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 2644,
-          "stars": 29691
-        },
-        {
           "date": "2026-11-17",
           "forks": 2646,
           "stars": 29702
@@ -1801,11 +1751,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1063641074,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1413,
-          "stars": 17443
-        },
         {
           "date": "2026-11-17",
           "forks": 1420,
@@ -2062,11 +2007,6 @@
       "repo_id": 10744183,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 6736,
-          "stars": 81429
-        },
-        {
           "date": "2026-11-17",
           "forks": 6736,
           "stars": 81441
@@ -2136,11 +2076,6 @@
       "last_seen": "2026-12-16",
       "repo_id": 1074561042,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1946,
-          "stars": 28764
-        },
         {
           "date": "2026-11-17",
           "forks": 1948,
@@ -2217,11 +2152,6 @@
       "repo_id": 1075381375,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 2973,
-          "stars": 24129
-        },
-        {
           "date": "2026-11-17",
           "forks": 2994,
           "stars": 24201
@@ -2297,11 +2227,6 @@
       "repo_id": 1076362809,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 723,
-          "stars": 15656
-        },
-        {
           "date": "2026-11-17",
           "forks": 722,
           "stars": 15650
@@ -2326,11 +2251,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1077819522,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3174,
-          "stars": 25529
-        },
         {
           "date": "2026-11-17",
           "forks": 3178,
@@ -2398,7 +2318,7 @@
       "first_seen": "2026-08-19",
       "full_name": "yusufkaraaslan/Skill_Seekers",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1078319457,
       "snapshots": [
         {
@@ -2470,6 +2390,11 @@
           "date": "2026-12-20",
           "forks": 1611,
           "stars": 15529
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1611,
+          "stars": 15534
         }
       ]
     },
@@ -2501,11 +2426,6 @@
       "last_seen": "2026-12-16",
       "repo_id": 1079084637,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4145,
-          "stars": 29859
-        },
         {
           "date": "2026-11-17",
           "forks": 4150,
@@ -2642,11 +2562,6 @@
       "repo_id": 1080370450,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 1461,
-          "stars": 16321
-        },
-        {
           "date": "2026-11-17",
           "forks": 1467,
           "stars": 16343
@@ -2773,14 +2688,9 @@
       "first_seen": "2026-08-23",
       "full_name": "shanraisshan/claude-code-best-practice",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1087192965,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 6876,
-          "stars": 69089
-        },
         {
           "date": "2026-11-17",
           "forks": 6876,
@@ -2865,6 +2775,11 @@
           "date": "2026-12-20",
           "forks": 7175,
           "stars": 74098
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 7213,
+          "stars": 74450
         }
       ]
     },
@@ -2896,11 +2811,6 @@
       "last_seen": "2026-12-16",
       "repo_id": 1097346685,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 6622,
-          "stars": 110793
-        },
         {
           "date": "2026-11-17",
           "forks": 6662,
@@ -2977,11 +2887,6 @@
       "repo_id": 1100776768,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 4922,
-          "stars": 47401
-        },
-        {
           "date": "2026-11-17",
           "forks": 4932,
           "stars": 47492
@@ -3048,14 +2953,9 @@
       "first_seen": "2026-08-25",
       "full_name": "jenkinsci/jenkins",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1103607,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 9832,
-          "stars": 26776
-        },
         {
           "date": "2026-11-17",
           "forks": 9835,
@@ -3140,6 +3040,11 @@
           "date": "2026-12-20",
           "forks": 9876,
           "stars": 26864
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 9880,
+          "stars": 26862
         }
       ]
     },
@@ -3287,11 +3192,6 @@
       "repo_id": 1124249918,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 1973,
-          "stars": 20431
-        },
-        {
           "date": "2026-11-17",
           "forks": 1974,
           "stars": 20442
@@ -3432,11 +3332,6 @@
       "repo_id": 1125856365,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 4475,
-          "stars": 39126
-        },
-        {
           "date": "2026-11-17",
           "forks": 4488,
           "stars": 39227
@@ -3562,11 +3457,6 @@
       "repo_id": 1127110039,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 2317,
-          "stars": 28078
-        },
-        {
           "date": "2026-11-17",
           "forks": 2317,
           "stars": 28102
@@ -3651,11 +3541,6 @@
       "last_seen": "2026-12-17",
       "repo_id": 1128025899,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 6362,
-          "stars": 32484
-        },
         {
           "date": "2026-11-17",
           "forks": 6364,
@@ -3793,14 +3678,9 @@
       "first_seen": "2026-08-19",
       "full_name": "1jehuang/jcode",
       "last_featured": null,
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-21",
       "repo_id": 1128204614,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2542,
-          "stars": 21797
-        },
         {
           "date": "2026-11-17",
           "forks": 2544,
@@ -3870,6 +3750,11 @@
           "date": "2026-12-16",
           "forks": 2673,
           "stars": 22636
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2729,
+          "stars": 23072
         }
       ]
     },
@@ -3941,11 +3826,6 @@
       "last_seen": "2026-12-16",
       "repo_id": 1129940957,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 6247,
-          "stars": 79760
-        },
         {
           "date": "2026-11-17",
           "forks": 6259,
@@ -4026,11 +3906,6 @@
       "last_seen": "2026-12-20",
       "repo_id": 1130564872,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 14081,
-          "stars": 90706
-        },
         {
           "date": "2026-11-17",
           "forks": 14096,
@@ -4123,14 +3998,9 @@
       "first_seen": "2026-08-25",
       "full_name": "Yeachan-Heo/oh-my-claudecode",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1130809465,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3648,
-          "stars": 40847
-        },
         {
           "date": "2026-11-17",
           "forks": 3650,
@@ -4215,6 +4085,11 @@
           "date": "2026-12-20",
           "forks": 3683,
           "stars": 41400
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3683,
+          "stars": 41408
         }
       ]
     },
@@ -4226,11 +4101,6 @@
       "last_seen": "2026-12-04",
       "repo_id": 1131202426,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2256,
-          "stars": 28934
-        },
         {
           "date": "2026-11-17",
           "forks": 2312,
@@ -4327,11 +4197,6 @@
       "repo_id": 1131513930,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 57578,
-          "stars": 72536
-        },
-        {
           "date": "2026-11-17",
           "forks": 57689,
           "stars": 72871
@@ -4403,14 +4268,9 @@
       "first_seen": "2026-08-16",
       "full_name": "vercel-labs/agent-browser",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1132001614,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3613,
-          "stars": 51655
-        },
         {
           "date": "2026-11-17",
           "forks": 3639,
@@ -4555,6 +4415,11 @@
           "date": "2026-12-20",
           "forks": 3963,
           "stars": 56559
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3963,
+          "stars": 56602
         }
       ]
     },
@@ -4563,7 +4428,7 @@
       "first_seen": "2026-10-23",
       "full_name": "aden-hive/hive",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1132431999,
       "snapshots": [
         {
@@ -4620,6 +4485,11 @@
           "date": "2026-12-20",
           "forks": 5623,
           "stars": 11230
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 5621,
+          "stars": 11238
         }
       ]
     },
@@ -4818,14 +4688,9 @@
       "first_seen": "2026-08-19",
       "full_name": "sickn33/agentic-awesome-skills",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1134426800,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 7199,
-          "stars": 49769
-        },
         {
           "date": "2026-11-17",
           "forks": 7224,
@@ -4900,6 +4765,11 @@
           "date": "2026-12-20",
           "forks": 7597,
           "stars": 52163
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 7647,
+          "stars": 52799
         }
       ]
     },
@@ -4968,14 +4838,9 @@
       "first_seen": "2026-08-25",
       "full_name": "jlcodes99/cockpit-tools",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1135492298,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1811,
-          "stars": 20011
-        },
         {
           "date": "2026-11-17",
           "forks": 1817,
@@ -5060,6 +4925,11 @@
           "date": "2026-12-20",
           "forks": 2037,
           "stars": 22089
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2047,
+          "stars": 22172
         }
       ]
     },
@@ -5068,14 +4938,9 @@
       "first_seen": "2026-08-27",
       "full_name": "lsdefine/GenericAgent",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1135791677,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1672,
-          "stars": 14422
-        },
         {
           "date": "2026-11-17",
           "forks": 1672,
@@ -5140,6 +5005,11 @@
           "date": "2026-12-20",
           "forks": 1692,
           "stars": 14588
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1692,
+          "stars": 14590
         }
       ]
     },
@@ -5257,11 +5127,6 @@
       "repo_id": 1136590548,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 44787,
-          "stars": 303880
-        },
-        {
           "date": "2026-11-17",
           "forks": 44879,
           "stars": 304745
@@ -5336,11 +5201,6 @@
       "last_seen": "2026-12-16",
       "repo_id": 1137711311,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3572,
-          "stars": 41179
-        },
         {
           "date": "2026-11-17",
           "forks": 3572,
@@ -5538,7 +5398,7 @@
       "first_seen": "2026-08-16",
       "full_name": "mvanhorn/last30days-skill",
       "last_featured": "2026-11-23",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1140843380,
       "snapshots": [
         {
@@ -5700,6 +5560,11 @@
           "date": "2026-12-20",
           "forks": 7788,
           "stars": 85910
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 7820,
+          "stars": 86196
         }
       ]
     },
@@ -5708,7 +5573,7 @@
       "first_seen": "2026-08-16",
       "full_name": "jo-inc/camofox-browser",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1142274728,
       "snapshots": [
         {
@@ -5775,6 +5640,11 @@
           "date": "2026-12-20",
           "forks": 1308,
           "stars": 12770
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1310,
+          "stars": 12785
         }
       ]
     },
@@ -5831,11 +5701,6 @@
       "last_seen": "2026-12-17",
       "repo_id": 1144115288,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2670,
-          "stars": 28792
-        },
         {
           "date": "2026-11-17",
           "forks": 2676,
@@ -5937,11 +5802,6 @@
       "repo_id": 1145022970,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 3961,
-          "stars": 21905
-        },
-        {
           "date": "2026-11-17",
           "forks": 3987,
           "stars": 22038
@@ -6022,11 +5882,6 @@
       "repo_id": 1147094660,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 8750,
-          "stars": 50108
-        },
-        {
           "date": "2026-11-17",
           "forks": 8753,
           "stars": 50133
@@ -6093,7 +5948,7 @@
       "first_seen": "2026-08-20",
       "full_name": "mattpocock/skills",
       "last_featured": "2026-10-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1148788086,
       "snapshots": [
         {
@@ -6130,6 +5985,11 @@
           "date": "2026-12-20",
           "forks": 29930,
           "stars": 353070
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 29989,
+          "stars": 353860
         }
       ]
     },
@@ -6159,11 +6019,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1155576139,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 8700,
-          "stars": 20030
-        },
         {
           "date": "2026-11-17",
           "forks": 8694,
@@ -6235,11 +6090,6 @@
       "repo_id": 1155787322,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 1248,
-          "stars": 14458
-        },
-        {
           "date": "2026-11-17",
           "forks": 1248,
           "stars": 14477
@@ -6270,11 +6120,6 @@
       "repo_id": 1156994049,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 2023,
-          "stars": 14745
-        },
-        {
           "date": "2026-11-17",
           "forks": 2036,
           "stars": 14822
@@ -6304,11 +6149,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1157102282,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 13474,
-          "stars": 87816
-        },
         {
           "date": "2026-11-17",
           "forks": 13531,
@@ -6431,7 +6271,7 @@
       "first_seen": "2026-08-13",
       "full_name": "pinchtab/pinchtab",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1158432527,
       "snapshots": [
         {
@@ -6508,6 +6348,11 @@
           "date": "2026-12-20",
           "forks": 788,
           "stars": 10660
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 787,
+          "stars": 10661
         }
       ]
     },
@@ -6534,11 +6379,6 @@
       "last_seen": "2026-12-17",
       "repo_id": 1158722119,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 12342,
-          "stars": 117967
-        },
         {
           "date": "2026-11-17",
           "forks": 12358,
@@ -6625,11 +6465,6 @@
       "repo_id": 1161163182,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 4222,
-          "stars": 42710
-        },
-        {
           "date": "2026-11-17",
           "forks": 4221,
           "stars": 42723
@@ -6696,14 +6531,9 @@
       "first_seen": "2026-11-11",
       "full_name": "vercel-labs/agent-desktop",
       "last_featured": "2026-11-23",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1161958643,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1799,
-          "stars": 24220
-        },
         {
           "date": "2026-11-17",
           "forks": 1839,
@@ -6828,6 +6658,11 @@
           "date": "2026-12-20",
           "forks": 2204,
           "stars": 29295
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2207,
+          "stars": 29345
         }
       ]
     },
@@ -6839,11 +6674,6 @@
       "last_seen": "2026-12-16",
       "repo_id": 1162099055,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 7794,
-          "stars": 116275
-        },
         {
           "date": "2026-11-17",
           "forks": 7833,
@@ -6920,11 +6750,6 @@
       "repo_id": 1162410458,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 2084,
-          "stars": 14441
-        },
-        {
           "date": "2026-11-17",
           "forks": 2095,
           "stars": 14506
@@ -6946,14 +6771,9 @@
       "first_seen": "2026-08-13",
       "full_name": "mksglu/context-mode",
       "last_featured": "2026-12-14",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1164477708,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2349,
-          "stars": 34145
-        },
         {
           "date": "2026-11-17",
           "forks": 2350,
@@ -7043,6 +6863,11 @@
           "date": "2026-12-20",
           "forks": 2826,
           "stars": 42912
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2847,
+          "stars": 43242
         }
       ]
     },
@@ -7051,14 +6876,9 @@
       "first_seen": "2026-08-13",
       "full_name": "Panniantong/Agent-Reach",
       "last_featured": "2026-10-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1165277268,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 10043,
-          "stars": 112086
-        },
         {
           "date": "2026-11-17",
           "forks": 10074,
@@ -7183,6 +7003,11 @@
           "date": "2026-12-20",
           "forks": 11105,
           "stars": 122235
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 11127,
+          "stars": 122492
         }
       ]
     },
@@ -7194,11 +7019,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1165324947,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3288,
-          "stars": 37793
-        },
         {
           "date": "2026-11-17",
           "forks": 3291,
@@ -7269,11 +7089,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1166102148,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4032,
-          "stars": 48695
-        },
         {
           "date": "2026-11-17",
           "forks": 4045,
@@ -7415,11 +7230,6 @@
       "repo_id": 1166408297,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 2701,
-          "stars": 30386
-        },
-        {
           "date": "2026-11-17",
           "forks": 2706,
           "stars": 30413
@@ -7540,11 +7350,6 @@
       "repo_id": 1167788341,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 2982,
-          "stars": 32782
-        },
-        {
           "date": "2026-11-17",
           "forks": 2985,
           "stars": 32807
@@ -7635,11 +7440,6 @@
       "repo_id": 1168753718,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 3912,
-          "stars": 27829
-        },
-        {
           "date": "2026-11-17",
           "forks": 3940,
           "stars": 27982
@@ -7709,11 +7509,6 @@
       "last_seen": "2026-12-17",
       "repo_id": 1168978399,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1749,
-          "stars": 16393
-        },
         {
           "date": "2026-11-17",
           "forks": 1752,
@@ -7790,11 +7585,6 @@
       "repo_id": 1170821064,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 18930,
-          "stars": 114157
-        },
-        {
           "date": "2026-11-17",
           "forks": 18970,
           "stars": 114392
@@ -7861,14 +7651,9 @@
       "first_seen": "2026-08-13",
       "full_name": "googleworkspace/cli",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1171026502,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1997,
-          "stars": 32330
-        },
         {
           "date": "2026-11-17",
           "forks": 1996,
@@ -7953,6 +7738,11 @@
           "date": "2026-12-20",
           "forks": 2049,
           "stars": 32836
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2054,
+          "stars": 32849
         }
       ]
     },
@@ -8115,11 +7905,6 @@
       "repo_id": 1177402105,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 7848,
-          "stars": 84768
-        },
-        {
           "date": "2026-11-17",
           "forks": 7905,
           "stars": 85332
@@ -8196,14 +7981,9 @@
       "first_seen": "2026-08-13",
       "full_name": "wanshuiyin/Auto-claude-code-research-in-sleep",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1177608268,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1548,
-          "stars": 19252
-        },
         {
           "date": "2026-11-17",
           "forks": 1553,
@@ -8318,6 +8098,11 @@
           "date": "2026-12-20",
           "forks": 1667,
           "stars": 21073
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1667,
+          "stars": 21100
         }
       ]
     },
@@ -8470,7 +8255,7 @@
       "first_seen": "2026-08-13",
       "full_name": "jackwener/OpenCLI",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1181982220,
       "snapshots": [
         {
@@ -8557,6 +8342,11 @@
           "date": "2026-12-20",
           "forks": 3271,
           "stars": 33634
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3275,
+          "stars": 33656
         }
       ]
     },
@@ -8625,14 +8415,9 @@
       "first_seen": "2026-08-13",
       "full_name": "stablyai/orca",
       "last_featured": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1183888342,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 7977,
-          "stars": 125843
-        },
         {
           "date": "2026-11-17",
           "forks": 8059,
@@ -8742,6 +8527,11 @@
           "date": "2026-12-20",
           "forks": 12734,
           "stars": 196736
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 12882,
+          "stars": 198992
         }
       ]
     },
@@ -8818,11 +8608,6 @@
       "repo_id": 1185590488,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 14095,
-          "stars": 79063
-        },
-        {
           "date": "2026-11-17",
           "forks": 14127,
           "stars": 79177
@@ -8893,11 +8678,6 @@
       "repo_id": 1186219527,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 1334,
-          "stars": 15582
-        },
-        {
           "date": "2026-11-17",
           "forks": 1336,
           "stars": 15596
@@ -8932,11 +8712,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1187630119,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2327,
-          "stars": 26249
-        },
         {
           "date": "2026-11-17",
           "forks": 2352,
@@ -9017,11 +8792,6 @@
       "last_seen": "2026-12-16",
       "repo_id": 1189825116,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 685,
-          "stars": 17952
-        },
         {
           "date": "2026-11-17",
           "forks": 823,
@@ -9153,11 +8923,6 @@
       "repo_id": 1193909050,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 4144,
-          "stars": 51197
-        },
-        {
           "date": "2026-11-17",
           "forks": 4161,
           "stars": 51436
@@ -9232,11 +8997,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1195360525,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 10917,
-          "stars": 80740
-        },
         {
           "date": "2026-11-17",
           "forks": 10977,
@@ -9368,11 +9128,6 @@
       "repo_id": 1197515131,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 14135,
-          "stars": 127681
-        },
-        {
           "date": "2026-11-17",
           "forks": 14144,
           "stars": 127845
@@ -9453,11 +9208,6 @@
       "repo_id": 1197569406,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 8621,
-          "stars": 15451
-        },
-        {
           "date": "2026-11-17",
           "forks": 8620,
           "stars": 15470
@@ -9492,11 +9242,6 @@
       "last_seen": "2026-12-20",
       "repo_id": 1198306812,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 6241,
-          "stars": 38330
-        },
         {
           "date": "2026-11-17",
           "forks": 6250,
@@ -9593,11 +9338,6 @@
       "repo_id": 1200597263,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 14248,
-          "stars": 148465
-        },
-        {
           "date": "2026-11-17",
           "forks": 14334,
           "stars": 149133
@@ -9667,11 +9407,6 @@
       "last_seen": "2026-12-16",
       "repo_id": 1201173969,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 7035,
-          "stars": 120480
-        },
         {
           "date": "2026-11-17",
           "forks": 7057,
@@ -9747,11 +9482,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1201656210,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 7675,
-          "stars": 60572
-        },
         {
           "date": "2026-11-17",
           "forks": 7674,
@@ -9848,11 +9578,6 @@
       "repo_id": 1203468533,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 1161,
-          "stars": 14758
-        },
-        {
           "date": "2026-11-17",
           "forks": 1161,
           "stars": 14765
@@ -9938,11 +9663,6 @@
       "repo_id": 1203777920,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 2525,
-          "stars": 17148
-        },
-        {
           "date": "2026-11-17",
           "forks": 2526,
           "stars": 17165
@@ -10008,9 +9728,15 @@
       "first_seen": "2026-08-13",
       "full_name": "debpalash/VoiceStudio",
       "last_featured": "2026-09-07",
-      "last_seen": "2026-10-27",
+      "last_seen": "2026-12-21",
       "repo_id": 1206390571,
-      "snapshots": []
+      "snapshots": [
+        {
+          "date": "2026-12-21",
+          "forks": 14815,
+          "stars": 131537
+        }
+      ]
     },
     "1206553433": {
       "feature_count": 0,
@@ -10060,11 +9786,6 @@
       "last_seen": "2026-12-16",
       "repo_id": 1207222725,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2306,
-          "stars": 28889
-        },
         {
           "date": "2026-11-17",
           "forks": 2312,
@@ -10231,11 +9952,6 @@
       "repo_id": 1209966933,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 113151,
-          "stars": 462089
-        },
-        {
           "date": "2026-11-17",
           "forks": 113687,
           "stars": 464490
@@ -10327,19 +10043,29 @@
         }
       ]
     },
+    "1212163658": {
+      "feature_count": 0,
+      "first_seen": "2026-12-21",
+      "full_name": "kangarooking/cangjie-skill",
+      "last_featured": null,
+      "last_seen": "2026-12-21",
+      "repo_id": 1212163658,
+      "snapshots": [
+        {
+          "date": "2026-12-21",
+          "forks": 1633,
+          "stars": 13876
+        }
+      ]
+    },
     "1212503250": {
       "feature_count": 2,
       "first_seen": "2026-08-13",
       "full_name": "citrolabs/ego-lite",
       "last_featured": "2026-10-26",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1212503250,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1298,
-          "stars": 22968
-        },
         {
           "date": "2026-11-17",
           "forks": 1317,
@@ -10484,6 +10210,11 @@
           "date": "2026-12-20",
           "forks": 1614,
           "stars": 28713
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1630,
+          "stars": 28898
         }
       ]
     },
@@ -10600,11 +10331,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1213049020,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1893,
-          "stars": 19092
-        },
         {
           "date": "2026-11-17",
           "forks": 1894,
@@ -10728,7 +10454,7 @@
       "first_seen": "2026-10-23",
       "full_name": "mautic/mautic",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 12204147,
       "snapshots": [
         {
@@ -10785,6 +10511,11 @@
           "date": "2026-12-20",
           "forks": 3619,
           "stars": 11256
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3620,
+          "stars": 11263
         }
       ]
     },
@@ -10999,11 +10730,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1224172037,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2763,
-          "stars": 30396
-        },
         {
           "date": "2026-11-17",
           "forks": 2781,
@@ -11276,13 +11002,18 @@
       "first_seen": "2026-12-20",
       "full_name": "antirez/ds4",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1231148626,
       "snapshots": [
         {
           "date": "2026-12-20",
           "forks": 2446,
           "stars": 24865
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2460,
+          "stars": 25051
         }
       ]
     },
@@ -11384,11 +11115,6 @@
       "repo_id": 1237819660,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 6661,
-          "stars": 44700
-        },
-        {
           "date": "2026-11-17",
           "forks": 6685,
           "stars": 44785
@@ -11459,11 +11185,6 @@
       "repo_id": 1238120057,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 3598,
-          "stars": 61302
-        },
-        {
           "date": "2026-11-17",
           "forks": 3603,
           "stars": 61410
@@ -11533,11 +11254,6 @@
       "last_seen": "2026-12-04",
       "repo_id": 1241960226,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4117,
-          "stars": 52167
-        },
         {
           "date": "2026-11-17",
           "forks": 4323,
@@ -11654,11 +11370,6 @@
       "repo_id": 1246148135,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 1194,
-          "stars": 15963
-        },
-        {
           "date": "2026-11-17",
           "forks": 1202,
           "stars": 16022
@@ -11742,33 +11453,7 @@
       "last_featured": "2026-08-24",
       "last_seen": "2026-11-20",
       "repo_id": 1248194723,
-      "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 962,
-          "stars": 25760
-        },
-        {
-          "date": "2026-11-17",
-          "forks": 965,
-          "stars": 25813
-        },
-        {
-          "date": "2026-11-18",
-          "forks": 967,
-          "stars": 25852
-        },
-        {
-          "date": "2026-11-19",
-          "forks": 972,
-          "stars": 25894
-        },
-        {
-          "date": "2026-11-20",
-          "forks": 978,
-          "stars": 25933
-        }
-      ]
+      "snapshots": []
     },
     "1251263546": {
       "feature_count": 0,
@@ -11954,11 +11639,6 @@
       "repo_id": 1255180606,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 1993,
-          "stars": 95686
-        },
-        {
           "date": "2026-11-17",
           "forks": 2001,
           "stars": 95733
@@ -12023,11 +11703,6 @@
       "last_seen": "2026-11-29",
       "repo_id": 1256690992,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 860,
-          "stars": 20809
-        },
         {
           "date": "2026-11-17",
           "forks": 864,
@@ -12179,11 +11854,6 @@
       "repo_id": 1260652867,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 1135,
-          "stars": 15726
-        },
-        {
           "date": "2026-11-17",
           "forks": 1138,
           "stars": 15803
@@ -12330,7 +12000,7 @@
       "first_seen": "2026-08-13",
       "full_name": "cobusgreyling/loop-engineering",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1263648864,
       "snapshots": [
         {
@@ -12432,6 +12102,11 @@
           "date": "2026-12-20",
           "forks": 1593,
           "stars": 11942
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1594,
+          "stars": 11947
         }
       ]
     },
@@ -13039,11 +12714,6 @@
       "repo_id": 1266797999,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 10721,
-          "stars": 191490
-        },
-        {
           "date": "2026-11-17",
           "forks": 10787,
           "stars": 192296
@@ -13205,7 +12875,7 @@
       "first_seen": "2026-12-13",
       "full_name": "magnitudedev/magnitude",
       "last_featured": "2026-12-14",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1267145484,
       "snapshots": [
         {
@@ -13242,6 +12912,11 @@
           "date": "2026-12-20",
           "forks": 1910,
           "stars": 22950
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1969,
+          "stars": 23405
         }
       ]
     },
@@ -13253,11 +12928,6 @@
       "last_seen": "2026-12-09",
       "repo_id": 1267485499,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1771,
-          "stars": 34866
-        },
         {
           "date": "2026-11-17",
           "forks": 1789,
@@ -13378,11 +13048,6 @@
       "last_seen": "2026-12-13",
       "repo_id": 1271560627,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1680,
-          "stars": 21618
-        },
         {
           "date": "2026-11-17",
           "forks": 1694,
@@ -13523,11 +13188,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1273138090,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3351,
-          "stars": 31238
-        },
         {
           "date": "2026-11-17",
           "forks": 3353,
@@ -13673,11 +13333,6 @@
       "last_seen": "2026-12-16",
       "repo_id": 1273427276,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4908,
-          "stars": 73276
-        },
         {
           "date": "2026-11-17",
           "forks": 4961,
@@ -13829,11 +13484,6 @@
       "repo_id": 1273646780,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 2991,
-          "stars": 17386
-        },
-        {
           "date": "2026-11-17",
           "forks": 3100,
           "stars": 17775
@@ -13978,11 +13628,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 1273824907,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1521,
-          "stars": 18580
-        },
         {
           "date": "2026-11-17",
           "forks": 1522,
@@ -14215,7 +13860,7 @@
       "first_seen": "2026-10-28",
       "full_name": "Tencent/BrowserSkill",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1276665883,
       "snapshots": [
         {
@@ -14317,6 +13962,11 @@
           "date": "2026-12-20",
           "forks": 840,
           "stars": 11158
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 840,
+          "stars": 11163
         }
       ]
     },
@@ -14328,11 +13978,6 @@
       "last_seen": "2026-12-19",
       "repo_id": 1277471539,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 12871,
-          "stars": 65146
-        },
         {
           "date": "2026-11-17",
           "forks": 12908,
@@ -14498,11 +14143,6 @@
       "last_seen": "2026-12-19",
       "repo_id": 1277477208,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1325,
-          "stars": 17966
-        },
         {
           "date": "2026-11-17",
           "forks": 1326,
@@ -14695,7 +14335,7 @@
       "first_seen": "2026-11-28",
       "full_name": "gamedev-skills/awesome-gamedev-agent-skills",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1278883735,
       "snapshots": [
         {
@@ -14752,6 +14392,11 @@
           "date": "2026-12-20",
           "forks": 1771,
           "stars": 16614
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1802,
+          "stars": 16858
         }
       ]
     },
@@ -14760,14 +14405,9 @@
       "first_seen": "2026-10-23",
       "full_name": "experientiallabs/experiential",
       "last_featured": "2026-12-14",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1279659344,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 310,
-          "stars": 17161
-        },
         {
           "date": "2026-11-17",
           "forks": 312,
@@ -14927,6 +14567,11 @@
           "date": "2026-12-20",
           "forks": 388,
           "stars": 24670
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 393,
+          "stars": 25021
         }
       ]
     },
@@ -14935,14 +14580,9 @@
       "first_seen": "2026-10-22",
       "full_name": "xerj-org/xerj",
       "last_featured": "2026-12-07",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1284653133,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1428,
-          "stars": 19124
-        },
         {
           "date": "2026-11-17",
           "forks": 1436,
@@ -15102,6 +14742,11 @@
           "date": "2026-12-20",
           "forks": 1354,
           "stars": 27689
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1357,
+          "stars": 27911
         }
       ]
     },
@@ -15110,7 +14755,7 @@
       "first_seen": "2026-09-26",
       "full_name": "esphome/esphome",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 128479644,
       "snapshots": [
         {
@@ -15167,6 +14812,11 @@
           "date": "2026-12-20",
           "forks": 5904,
           "stars": 12324
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 5908,
+          "stars": 12326
         }
       ]
     },
@@ -15175,14 +14825,9 @@
       "first_seen": "2026-08-13",
       "full_name": "JustVugg/colibri",
       "last_featured": "2026-11-09",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1286080397,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 6210,
-          "stars": 51379
-        },
         {
           "date": "2026-11-17",
           "forks": 6244,
@@ -15342,6 +14987,11 @@
           "date": "2026-12-20",
           "forks": 6910,
           "stars": 57224
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 6919,
+          "stars": 57298
         }
       ]
     },
@@ -15350,7 +15000,7 @@
       "first_seen": "2026-09-30",
       "full_name": "hydra-db/hydradb",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1287908540,
       "snapshots": [
         {
@@ -15452,6 +15102,11 @@
           "date": "2026-12-20",
           "forks": 5332,
           "stars": 13166
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 5325,
+          "stars": 13166
         }
       ]
     },
@@ -15460,7 +15115,7 @@
       "first_seen": "2026-10-23",
       "full_name": "trailhq/Trail-Code",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1288325627,
       "snapshots": [
         {
@@ -15562,6 +15217,11 @@
           "date": "2026-12-20",
           "forks": 1060,
           "stars": 11842
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1062,
+          "stars": 11853
         }
       ]
     },
@@ -15570,14 +15230,9 @@
       "first_seen": "2026-08-25",
       "full_name": "home-assistant/core",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 12888993,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 39345,
-          "stars": 92335
-        },
         {
           "date": "2026-11-17",
           "forks": 39351,
@@ -15662,6 +15317,11 @@
           "date": "2026-12-20",
           "forks": 39569,
           "stars": 93027
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 39566,
+          "stars": 93045
         }
       ]
     },
@@ -15670,7 +15330,7 @@
       "first_seen": "2026-08-13",
       "full_name": "oso95/scroll-world",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1291501023,
       "snapshots": [
         {
@@ -15772,6 +15432,11 @@
           "date": "2026-12-20",
           "forks": 1262,
           "stars": 11937
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1262,
+          "stars": 11954
         }
       ]
     },
@@ -15780,7 +15445,7 @@
       "first_seen": "2026-08-13",
       "full_name": "petergyang/no-ai-slop",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1291783779,
       "snapshots": [
         {
@@ -15882,6 +15547,11 @@
           "date": "2026-12-20",
           "forks": 1017,
           "stars": 14332
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1017,
+          "stars": 14347
         }
       ]
     },
@@ -15935,7 +15605,7 @@
       "first_seen": "2026-10-23",
       "full_name": "TencentCloud/Octop",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1293600453,
       "snapshots": [
         {
@@ -16037,6 +15707,11 @@
           "date": "2026-12-20",
           "forks": 1936,
           "stars": 13642
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1941,
+          "stars": 13711
         }
       ]
     },
@@ -16045,7 +15720,7 @@
       "first_seen": "2026-11-03",
       "full_name": "jakubkrehel/skills",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1296300799,
       "snapshots": [
         {
@@ -16147,6 +15822,11 @@
           "date": "2026-12-20",
           "forks": 573,
           "stars": 14329
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 575,
+          "stars": 14351
         }
       ]
     },
@@ -16155,7 +15835,7 @@
       "first_seen": "2026-11-01",
       "full_name": "AhmadHassan-BTed/Turnitout-Humanizer",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1296584905,
       "snapshots": [
         {
@@ -16257,6 +15937,11 @@
           "date": "2026-12-20",
           "forks": 393,
           "stars": 13193
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 394,
+          "stars": 13211
         }
       ]
     },
@@ -16280,7 +15965,7 @@
       "first_seen": "2026-08-13",
       "full_name": "MDX-Tom/gpt-instruct",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1297316519,
       "snapshots": [
         {
@@ -16382,6 +16067,11 @@
           "date": "2026-12-20",
           "forks": 1636,
           "stars": 12832
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1637,
+          "stars": 12868
         }
       ]
     },
@@ -16505,7 +16195,7 @@
       "first_seen": "2026-08-13",
       "full_name": "openai/codex-security",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1299769220,
       "snapshots": [
         {
@@ -16617,6 +16307,11 @@
           "date": "2026-12-20",
           "forks": 1211,
           "stars": 14801
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1212,
+          "stars": 14817
         }
       ]
     },
@@ -16625,14 +16320,9 @@
       "first_seen": "2026-08-13",
       "full_name": "xai-org/grok-build",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1300902838,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 5246,
-          "stars": 27784
-        },
         {
           "date": "2026-11-17",
           "forks": 5244,
@@ -16792,6 +16482,11 @@
           "date": "2026-12-20",
           "forks": 5311,
           "stars": 28329
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 5311,
+          "stars": 28339
         }
       ]
     },
@@ -16800,14 +16495,9 @@
       "first_seen": "2026-08-13",
       "full_name": "img2threejs/img2threejs",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1301140808,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1821,
-          "stars": 21414
-        },
         {
           "date": "2026-11-17",
           "forks": 1832,
@@ -16967,6 +16657,11 @@
           "date": "2026-12-20",
           "forks": 1994,
           "stars": 23422
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1999,
+          "stars": 23487
         }
       ]
     },
@@ -16975,14 +16670,9 @@
       "first_seen": "2026-08-13",
       "full_name": "Fei-Away/Codex-Dream-Skin",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1301597356,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1394,
-          "stars": 15418
-        },
         {
           "date": "2026-11-17",
           "forks": 1396,
@@ -17097,6 +16787,11 @@
           "date": "2026-12-20",
           "forks": 1407,
           "stars": 15602
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1407,
+          "stars": 15607
         }
       ]
     },
@@ -17105,7 +16800,7 @@
       "first_seen": "2026-12-16",
       "full_name": "superdesigndev/treg",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1301657572,
       "snapshots": [
         {
@@ -17132,6 +16827,11 @@
           "date": "2026-12-20",
           "forks": 1311,
           "stars": 11130
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1317,
+          "stars": 11168
         }
       ]
     },
@@ -17175,7 +16875,7 @@
       "first_seen": "2026-12-16",
       "full_name": "RinDig/icm-architect",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1304957651,
       "snapshots": [
         {
@@ -17202,6 +16902,11 @@
           "date": "2026-12-20",
           "forks": 1134,
           "stars": 13660
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1182,
+          "stars": 14260
         }
       ]
     },
@@ -17210,14 +16915,9 @@
       "first_seen": "2026-10-16",
       "full_name": "DuarteSantos8/openGym",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1305213943,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2907,
-          "stars": 21529
-        },
         {
           "date": "2026-11-17",
           "forks": 2961,
@@ -17377,6 +17077,11 @@
           "date": "2026-12-20",
           "forks": 3718,
           "stars": 27074
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3734,
+          "stars": 27151
         }
       ]
     },
@@ -17385,14 +17090,9 @@
       "first_seen": "2026-08-13",
       "full_name": "Vincentwei1021/video-shotcraft",
       "last_featured": "2026-09-14",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1305663861,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1876,
-          "stars": 20095
-        },
         {
           "date": "2026-11-17",
           "forks": 1908,
@@ -17552,6 +17252,11 @@
           "date": "2026-12-20",
           "forks": 2539,
           "stars": 27980
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2555,
+          "stars": 28113
         }
       ]
     },
@@ -17560,14 +17265,9 @@
       "first_seen": "2026-08-13",
       "full_name": "andrewyng/openworker",
       "last_featured": "2026-12-07",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1306128367,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2756,
-          "stars": 19347
-        },
         {
           "date": "2026-11-17",
           "forks": 2764,
@@ -17727,6 +17427,11 @@
           "date": "2026-12-20",
           "forks": 3394,
           "stars": 23987
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3403,
+          "stars": 24042
         }
       ]
     },
@@ -17735,14 +17440,9 @@
       "first_seen": "2026-09-13",
       "full_name": "FlashML-org/FreeToken",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1307001698,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1709,
-          "stars": 17228
-        },
         {
           "date": "2026-11-17",
           "forks": 1713,
@@ -17892,6 +17592,11 @@
           "date": "2026-12-20",
           "forks": 1795,
           "stars": 18096
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1798,
+          "stars": 18117
         }
       ]
     },
@@ -17900,7 +17605,7 @@
       "first_seen": "2026-10-23",
       "full_name": "e2e-inc/e2e",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1308631234,
       "snapshots": [
         {
@@ -18012,6 +17717,11 @@
           "date": "2026-12-20",
           "forks": 891,
           "stars": 15226
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 891,
+          "stars": 15249
         }
       ]
     },
@@ -18020,7 +17730,7 @@
       "first_seen": "2026-11-28",
       "full_name": "makecindy/cindy",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1309102418,
       "snapshots": [
         {
@@ -18077,6 +17787,11 @@
           "date": "2026-12-20",
           "forks": 1569,
           "stars": 11328
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1571,
+          "stars": 11342
         }
       ]
     },
@@ -18085,14 +17800,9 @@
       "first_seen": "2026-09-26",
       "full_name": "miuuyy/codex-chatgpt-web",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1312807575,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1230,
-          "stars": 15745
-        },
         {
           "date": "2026-11-17",
           "forks": 1232,
@@ -18212,6 +17922,11 @@
           "date": "2026-12-20",
           "forks": 1252,
           "stars": 16253
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1250,
+          "stars": 16263
         }
       ]
     },
@@ -18220,7 +17935,7 @@
       "first_seen": "2026-08-13",
       "full_name": "MoonshotAI/Kimi-K3",
       "last_featured": "2026-08-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1313576395,
       "snapshots": [
         {
@@ -18302,6 +18017,11 @@
           "date": "2026-12-20",
           "forks": 813,
           "stars": 9203
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 813,
+          "stars": 9205
         }
       ]
     },
@@ -18310,14 +18030,9 @@
       "first_seen": "2026-10-30",
       "full_name": "elayadesign/ai-design-skills",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1315788496,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1206,
-          "stars": 15635
-        },
         {
           "date": "2026-11-17",
           "forks": 1211,
@@ -18467,6 +18182,11 @@
           "date": "2026-12-20",
           "forks": 1466,
           "stars": 17786
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1468,
+          "stars": 17809
         }
       ]
     },
@@ -18475,7 +18195,7 @@
       "first_seen": "2026-10-23",
       "full_name": "pollen-robotics/microduck",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1315850547,
       "snapshots": [
         {
@@ -18582,6 +18302,11 @@
           "date": "2026-12-20",
           "forks": 1884,
           "stars": 14562
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1888,
+          "stars": 14576
         }
       ]
     },
@@ -18590,14 +18315,9 @@
       "first_seen": "2026-09-23",
       "full_name": "hypit-ai/hypit",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1316470719,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3515,
-          "stars": 30020
-        },
         {
           "date": "2026-11-17",
           "forks": 3547,
@@ -18757,6 +18477,11 @@
           "date": "2026-12-20",
           "forks": 3977,
           "stars": 33171
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3989,
+          "stars": 33250
         }
       ]
     },
@@ -18765,14 +18490,9 @@
       "first_seen": "2026-08-13",
       "full_name": "yc-software/qm",
       "last_featured": "2026-08-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1316527318,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1964,
-          "stars": 15712
-        },
         {
           "date": "2026-11-17",
           "forks": 1962,
@@ -18917,6 +18637,11 @@
           "date": "2026-12-20",
           "forks": 2067,
           "stars": 16682
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2067,
+          "stars": 16686
         }
       ]
     },
@@ -18925,7 +18650,7 @@
       "first_seen": "2026-08-13",
       "full_name": "MiniMax-AI/MiniMax-H3",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1317041031,
       "snapshots": [
         {
@@ -19027,6 +18752,11 @@
           "date": "2026-12-20",
           "forks": 1000,
           "stars": 12826
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1002,
+          "stars": 12855
         }
       ]
     },
@@ -19035,7 +18765,7 @@
       "first_seen": "2026-10-23",
       "full_name": "genspark-ai/genoffice",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1318187016,
       "snapshots": [
         {
@@ -19137,6 +18867,11 @@
           "date": "2026-12-20",
           "forks": 2051,
           "stars": 15441
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2059,
+          "stars": 15517
         }
       ]
     },
@@ -19145,7 +18880,7 @@
       "first_seen": "2026-08-13",
       "full_name": "trycompai/crm",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1318768894,
       "snapshots": [
         {
@@ -19247,6 +18982,11 @@
           "date": "2026-12-20",
           "forks": 1862,
           "stars": 12492
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1864,
+          "stars": 12501
         }
       ]
     },
@@ -19255,7 +18995,7 @@
       "first_seen": "2026-08-12",
       "full_name": "FareedKhan-dev/kimi-k3-in-c",
       "last_featured": "2026-08-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1319154759,
       "snapshots": [
         {
@@ -19357,6 +19097,11 @@
           "date": "2026-12-20",
           "forks": 2080,
           "stars": 13406
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2083,
+          "stars": 13423
         }
       ]
     },
@@ -19365,7 +19110,7 @@
       "first_seen": "2026-12-16",
       "full_name": "doorlessai/stickman-video-director",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1321408165,
       "snapshots": [
         {
@@ -19392,6 +19137,11 @@
           "date": "2026-12-20",
           "forks": 2114,
           "stars": 12737
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2136,
+          "stars": 12875
         }
       ]
     },
@@ -19400,14 +19150,9 @@
       "first_seen": "2026-08-12",
       "full_name": "firecrawl/anydoc",
       "last_featured": "2026-08-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1322012299,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1532,
-          "stars": 23552
-        },
         {
           "date": "2026-11-17",
           "forks": 1532,
@@ -19567,6 +19312,11 @@
           "date": "2026-12-20",
           "forks": 1585,
           "stars": 24051
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1584,
+          "stars": 24066
         }
       ]
     },
@@ -19575,14 +19325,9 @@
       "first_seen": "2026-10-09",
       "full_name": "boykopovar/AnyPS5",
       "last_featured": "2026-10-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1322250666,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 5193,
-          "stars": 54225
-        },
         {
           "date": "2026-11-17",
           "forks": 5231,
@@ -19742,6 +19487,11 @@
           "date": "2026-12-20",
           "forks": 6213,
           "stars": 63972
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 6215,
+          "stars": 63986
         }
       ]
     },
@@ -19750,7 +19500,7 @@
       "first_seen": "2026-09-13",
       "full_name": "pathwaycom/arc-task-gen",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1322954467,
       "snapshots": [
         {
@@ -19852,6 +19602,11 @@
           "date": "2026-12-20",
           "forks": 78,
           "stars": 10765
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 78,
+          "stars": 10763
         }
       ]
     },
@@ -19863,11 +19618,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 132464395,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 46112,
-          "stars": 159569
-        },
         {
           "date": "2026-11-17",
           "forks": 46106,
@@ -19935,7 +19685,7 @@
       "first_seen": "2026-12-16",
       "full_name": "CYQawa/YunX",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1325498898,
       "snapshots": [
         {
@@ -19962,6 +19712,11 @@
           "date": "2026-12-20",
           "forks": 529,
           "stars": 11190
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 530,
+          "stars": 11256
         }
       ]
     },
@@ -19970,7 +19725,7 @@
       "first_seen": "2026-12-01",
       "full_name": "miqdadbadjuber/anti-slop",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1326531152,
       "snapshots": [
         {
@@ -20012,6 +19767,11 @@
           "date": "2026-12-20",
           "forks": 767,
           "stars": 11651
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 773,
+          "stars": 11695
         }
       ]
     },
@@ -20080,14 +19840,9 @@
       "first_seen": "2026-10-10",
       "full_name": "lexmount/moli",
       "last_featured": "2026-10-26",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1329849289,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 680,
-          "stars": 23825
-        },
         {
           "date": "2026-11-17",
           "forks": 685,
@@ -20247,6 +20002,11 @@
           "date": "2026-12-20",
           "forks": 747,
           "stars": 25274
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 750,
+          "stars": 25307
         }
       ]
     },
@@ -20255,14 +20015,9 @@
       "first_seen": "2026-08-14",
       "full_name": "guillaumemeyer/watermarks-remover",
       "last_featured": "2026-08-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1331135699,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3117,
-          "stars": 27513
-        },
         {
           "date": "2026-11-17",
           "forks": 3127,
@@ -20422,6 +20177,11 @@
           "date": "2026-12-20",
           "forks": 3418,
           "stars": 30854
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3431,
+          "stars": 30939
         }
       ]
     },
@@ -20430,14 +20190,9 @@
       "first_seen": "2026-11-01",
       "full_name": "milind-soni/OpenMausBot",
       "last_featured": "2026-11-09",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1331261687,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3263,
-          "stars": 23463
-        },
         {
           "date": "2026-11-17",
           "forks": 3374,
@@ -20597,6 +20352,11 @@
           "date": "2026-12-20",
           "forks": 4768,
           "stars": 32887
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 4781,
+          "stars": 32968
         }
       ]
     },
@@ -20605,7 +20365,7 @@
       "first_seen": "2026-10-28",
       "full_name": "zhu1090093659/dsh-web",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1331636953,
       "snapshots": [
         {
@@ -20707,6 +20467,11 @@
           "date": "2026-12-20",
           "forks": 655,
           "stars": 10864
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 657,
+          "stars": 10865
         }
       ]
     },
@@ -20715,7 +20480,7 @@
       "first_seen": "2026-11-28",
       "full_name": "openbot-hub/openbot",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1332461149,
       "snapshots": [
         {
@@ -20787,6 +20552,11 @@
           "date": "2026-12-20",
           "forks": 1817,
           "stars": 18197
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1833,
+          "stars": 18401
         }
       ]
     },
@@ -20795,7 +20565,7 @@
       "first_seen": "2026-12-16",
       "full_name": "elie222/rakazo",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1332781509,
       "snapshots": [
         {
@@ -20822,6 +20592,11 @@
           "date": "2026-12-20",
           "forks": 2190,
           "stars": 12157
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2199,
+          "stars": 12220
         }
       ]
     },
@@ -20830,14 +20605,9 @@
       "first_seen": "2026-08-14",
       "full_name": "deepseek-ai/deepseek-harness",
       "last_featured": "2026-10-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1333065091,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 34837,
-          "stars": 281666
-        },
         {
           "date": "2026-11-17",
           "forks": 34987,
@@ -20997,6 +20767,11 @@
           "date": "2026-12-20",
           "forks": 37468,
           "stars": 297617
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 37543,
+          "stars": 297980
         }
       ]
     },
@@ -21005,14 +20780,9 @@
       "first_seen": "2026-10-03",
       "full_name": "dataelement/dsh-desktop",
       "last_featured": "2026-10-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1333165619,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 654,
-          "stars": 19158
-        },
         {
           "date": "2026-11-17",
           "forks": 660,
@@ -21172,6 +20942,11 @@
           "date": "2026-12-20",
           "forks": 704,
           "stars": 20766
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 705,
+          "stars": 20922
         }
       ]
     },
@@ -21180,14 +20955,9 @@
       "first_seen": "2026-08-23",
       "full_name": "awesome-dsh-plugin/awesome-dsh-plugin",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1333175049,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 8552,
-          "stars": 24791
-        },
         {
           "date": "2026-11-17",
           "forks": 8729,
@@ -21347,6 +21117,11 @@
           "date": "2026-12-20",
           "forks": 11963,
           "stars": 26904
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 12062,
+          "stars": 26935
         }
       ]
     },
@@ -21355,14 +21130,9 @@
       "first_seen": "2026-08-17",
       "full_name": "anywhere-labs/dsh-desktop",
       "last_featured": "2026-08-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1333321333,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1636,
-          "stars": 36088
-        },
         {
           "date": "2026-11-17",
           "forks": 1644,
@@ -21522,6 +21292,11 @@
           "date": "2026-12-20",
           "forks": 1711,
           "stars": 37980
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1712,
+          "stars": 38009
         }
       ]
     },
@@ -21530,14 +21305,9 @@
       "first_seen": "2026-10-05",
       "full_name": "google/artemis",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1333399642,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1948,
-          "stars": 17487
-        },
         {
           "date": "2026-11-17",
           "forks": 1957,
@@ -21697,6 +21467,11 @@
           "date": "2026-12-20",
           "forks": 2190,
           "stars": 19208
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2196,
+          "stars": 19238
         }
       ]
     },
@@ -21705,7 +21480,7 @@
       "first_seen": "2026-11-01",
       "full_name": "dsh-market/dsh-market",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1333807290,
       "snapshots": [
         {
@@ -21812,6 +21587,11 @@
           "date": "2026-12-20",
           "forks": 609,
           "stars": 15105
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 612,
+          "stars": 15158
         }
       ]
     },
@@ -21820,7 +21600,7 @@
       "first_seen": "2026-11-22",
       "full_name": "CopilotKit/OpenBot",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1336502227,
       "snapshots": [
         {
@@ -21912,6 +21692,11 @@
           "date": "2026-12-20",
           "forks": 2089,
           "stars": 16465
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2116,
+          "stars": 16603
         }
       ]
     },
@@ -21920,14 +21705,9 @@
       "first_seen": "2026-10-26",
       "full_name": "peach-mitao/peach",
       "last_featured": "2026-11-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1339970099,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1774,
-          "stars": 15091
-        },
         {
           "date": "2026-11-17",
           "forks": 1781,
@@ -22042,6 +21822,11 @@
           "date": "2026-12-20",
           "forks": 1863,
           "stars": 16112
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1863,
+          "stars": 16125
         }
       ]
     },
@@ -22050,7 +21835,7 @@
       "first_seen": "2026-11-28",
       "full_name": "JiaFeiMiao-K-Cat/DiscImageStudio",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1343344945,
       "snapshots": [
         {
@@ -22107,6 +21892,11 @@
           "date": "2026-12-20",
           "forks": 489,
           "stars": 12143
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 489,
+          "stars": 12181
         }
       ]
     },
@@ -22115,14 +21905,9 @@
       "first_seen": "2026-10-23",
       "full_name": "jub0t/Concat",
       "last_featured": "2026-11-23",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1346499044,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2198,
-          "stars": 17853
-        },
         {
           "date": "2026-11-17",
           "forks": 2229,
@@ -22282,6 +22067,11 @@
           "date": "2026-12-20",
           "forks": 3489,
           "stars": 28572
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3513,
+          "stars": 28741
         }
       ]
     },
@@ -22290,7 +22080,7 @@
       "first_seen": "2026-11-28",
       "full_name": "crmne/spotifast",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1348483831,
       "snapshots": [
         {
@@ -22347,6 +22137,11 @@
           "date": "2026-12-20",
           "forks": 803,
           "stars": 12293
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 809,
+          "stars": 12347
         }
       ]
     },
@@ -22355,7 +22150,7 @@
       "first_seen": "2026-11-29",
       "full_name": "NJUAgent/Research-Starter-Kit",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1350323171,
       "snapshots": [
         {
@@ -22407,6 +22202,11 @@
           "date": "2026-12-20",
           "forks": 423,
           "stars": 11137
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 424,
+          "stars": 11154
         }
       ]
     },
@@ -22415,7 +22215,7 @@
       "first_seen": "2026-11-28",
       "full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1350978527,
       "snapshots": [
         {
@@ -22472,6 +22272,11 @@
           "date": "2026-12-20",
           "forks": 428,
           "stars": 12920
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 429,
+          "stars": 13075
         }
       ]
     },
@@ -22480,7 +22285,7 @@
       "first_seen": "2026-09-07",
       "full_name": "lnkiai/m3e-canvas",
       "last_featured": "2026-09-07",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1354310030,
       "snapshots": [
         {
@@ -22582,6 +22387,11 @@
           "date": "2026-12-20",
           "forks": 1259,
           "stars": 11239
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1260,
+          "stars": 11244
         }
       ]
     },
@@ -22635,7 +22445,7 @@
       "first_seen": "2026-12-16",
       "full_name": "Albert-Weasker/niubigeo",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1356159928,
       "snapshots": [
         {
@@ -22662,6 +22472,11 @@
           "date": "2026-12-20",
           "forks": 822,
           "stars": 11158
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 822,
+          "stars": 11152
         }
       ]
     },
@@ -22670,14 +22485,9 @@
       "first_seen": "2026-09-23",
       "full_name": "eternity4719/HowToLiveBetter",
       "last_featured": "2026-10-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1359648985,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 6738,
-          "stars": 75941
-        },
         {
           "date": "2026-11-17",
           "forks": 6764,
@@ -22837,6 +22647,11 @@
           "date": "2026-12-20",
           "forks": 7067,
           "stars": 79674
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 7071,
+          "stars": 79738
         }
       ]
     },
@@ -22845,7 +22660,7 @@
       "first_seen": "2026-11-22",
       "full_name": "Edge0-AI/Edge0",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1361439328,
       "snapshots": [
         {
@@ -22932,6 +22747,11 @@
           "date": "2026-12-20",
           "forks": 1497,
           "stars": 11061
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1504,
+          "stars": 11241
         }
       ]
     },
@@ -22940,7 +22760,7 @@
       "first_seen": "2026-12-16",
       "full_name": "aws/aws-emulator",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1366593263,
       "snapshots": [
         {
@@ -22967,6 +22787,11 @@
           "date": "2026-12-20",
           "forks": 628,
           "stars": 11078
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 630,
+          "stars": 11086
         }
       ]
     },
@@ -22975,7 +22800,7 @@
       "first_seen": "2026-11-30",
       "full_name": "Jakeschincariol/instagram-agent-skill",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1368447577,
       "snapshots": [
         {
@@ -23022,6 +22847,11 @@
           "date": "2026-12-20",
           "forks": 2205,
           "stars": 13831
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2216,
+          "stars": 13919
         }
       ]
     },
@@ -23030,14 +22860,9 @@
       "first_seen": "2026-11-03",
       "full_name": "google/elephant-goldfish-model",
       "last_featured": "2026-11-23",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1368596582,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1467,
-          "stars": 19811
-        },
         {
           "date": "2026-11-17",
           "forks": 1512,
@@ -23197,6 +23022,11 @@
           "date": "2026-12-20",
           "forks": 2058,
           "stars": 27660
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2069,
+          "stars": 27770
         }
       ]
     },
@@ -23205,14 +23035,9 @@
       "first_seen": "2026-10-10",
       "full_name": "robbietilton/Compositor",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1373614120,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1859,
-          "stars": 18692
-        },
         {
           "date": "2026-11-17",
           "forks": 1860,
@@ -23372,6 +23197,11 @@
           "date": "2026-12-20",
           "forks": 1922,
           "stars": 19304
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1924,
+          "stars": 19325
         }
       ]
     },
@@ -23380,14 +23210,9 @@
       "first_seen": "2026-09-22",
       "full_name": "browser-use/jev-ultrafast",
       "last_featured": "2026-09-28",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1373655162,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1888,
-          "stars": 24523
-        },
         {
           "date": "2026-11-17",
           "forks": 1888,
@@ -23547,6 +23372,11 @@
           "date": "2026-12-20",
           "forks": 1919,
           "stars": 25107
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1920,
+          "stars": 25108
         }
       ]
     },
@@ -23558,11 +23388,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 137451403,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 13288,
-          "stars": 33524
-        },
         {
           "date": "2026-11-17",
           "forks": 13291,
@@ -23630,7 +23455,7 @@
       "first_seen": "2026-10-28",
       "full_name": "jaredpalmer/kev",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1375069862,
       "snapshots": [
         {
@@ -23732,6 +23557,11 @@
           "date": "2026-12-20",
           "forks": 768,
           "stars": 10907
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 770,
+          "stars": 10920
         }
       ]
     },
@@ -23740,14 +23570,9 @@
       "first_seen": "2026-09-23",
       "full_name": "NandhaKishorM/laya",
       "last_featured": "2026-09-28",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1375382253,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3190,
-          "stars": 35571
-        },
         {
           "date": "2026-11-17",
           "forks": 3198,
@@ -23907,6 +23732,11 @@
           "date": "2026-12-20",
           "forks": 3263,
           "stars": 36440
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3260,
+          "stars": 36446
         }
       ]
     },
@@ -23915,14 +23745,9 @@
       "first_seen": "2026-10-12",
       "full_name": "cdyforever/how-to-live-better",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1375997079,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1105,
-          "stars": 14705
-        },
         {
           "date": "2026-11-17",
           "forks": 1110,
@@ -24037,6 +23862,11 @@
           "date": "2026-12-20",
           "forks": 1157,
           "stars": 15606
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1158,
+          "stars": 15622
         }
       ]
     },
@@ -24070,14 +23900,9 @@
       "first_seen": "2026-10-05",
       "full_name": "yetone/magpie",
       "last_featured": "2026-12-07",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1383809012,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3326,
-          "stars": 37020
-        },
         {
           "date": "2026-11-17",
           "forks": 3403,
@@ -24237,6 +24062,11 @@
           "date": "2026-12-20",
           "forks": 4781,
           "stars": 50498
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 4813,
+          "stars": 50731
         }
       ]
     },
@@ -24245,14 +24075,9 @@
       "first_seen": "2026-10-23",
       "full_name": "Droid-Deck/DroidDeck",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1385776214,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1039,
-          "stars": 20322
-        },
         {
           "date": "2026-11-17",
           "forks": 1054,
@@ -24412,6 +24237,11 @@
           "date": "2026-12-20",
           "forks": 1298,
           "stars": 25292
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1302,
+          "stars": 25371
         }
       ]
     },
@@ -24420,7 +24250,7 @@
       "first_seen": "2026-10-23",
       "full_name": "shihabal3amri/DiPlay",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1385817306,
       "snapshots": [
         {
@@ -24527,6 +24357,11 @@
           "date": "2026-12-20",
           "forks": 1902,
           "stars": 14803
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1902,
+          "stars": 14824
         }
       ]
     },
@@ -24535,14 +24370,9 @@
       "first_seen": "2026-10-13",
       "full_name": "Ebony-Vinyl/dsh-our-free-model",
       "last_featured": "2026-10-26",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1385896447,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2129,
-          "stars": 75919
-        },
         {
           "date": "2026-11-17",
           "forks": 2191,
@@ -24702,6 +24532,11 @@
           "date": "2026-12-20",
           "forks": 2907,
           "stars": 99957
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2918,
+          "stars": 100269
         }
       ]
     },
@@ -24710,14 +24545,9 @@
       "first_seen": "2026-10-05",
       "full_name": "Niko1221/Strata",
       "last_featured": "2026-12-07",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1385946301,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4921,
-          "stars": 44566
-        },
         {
           "date": "2026-11-17",
           "forks": 4980,
@@ -24877,6 +24707,11 @@
           "date": "2026-12-20",
           "forks": 7399,
           "stars": 66398
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 7475,
+          "stars": 66897
         }
       ]
     },
@@ -24885,14 +24720,9 @@
       "first_seen": "2026-11-01",
       "full_name": "lemomo-ai/lemo-opuscar",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1389011744,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2102,
-          "stars": 16805
-        },
         {
           "date": "2026-11-17",
           "forks": 2180,
@@ -25052,6 +24882,11 @@
           "date": "2026-12-20",
           "forks": 4155,
           "stars": 31127
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 4200,
+          "stars": 31384
         }
       ]
     },
@@ -25060,14 +24895,9 @@
       "first_seen": "2026-10-26",
       "full_name": "yihui-dev/awesome-opus5-5-videos",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1390273274,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1627,
-          "stars": 15354
-        },
         {
           "date": "2026-11-17",
           "forks": 1652,
@@ -25217,6 +25047,11 @@
           "date": "2026-12-20",
           "forks": 1949,
           "stars": 18013
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1955,
+          "stars": 18039
         }
       ]
     },
@@ -25225,14 +25060,9 @@
       "first_seen": "2026-08-25",
       "full_name": "PrefectHQ/prefect",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 139199684,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2664,
-          "stars": 24161
-        },
         {
           "date": "2026-11-17",
           "forks": 2666,
@@ -25317,6 +25147,11 @@
           "date": "2026-12-20",
           "forks": 2757,
           "stars": 24354
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2761,
+          "stars": 24361
         }
       ]
     },
@@ -25325,14 +25160,9 @@
       "first_seen": "2026-10-23",
       "full_name": "KnifeLemon/Filee",
       "last_featured": "2026-11-23",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1396526702,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1575,
-          "stars": 27627
-        },
         {
           "date": "2026-11-17",
           "forks": 1611,
@@ -25492,6 +25322,11 @@
           "date": "2026-12-20",
           "forks": 2126,
           "stars": 37667
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2147,
+          "stars": 37994
         }
       ]
     },
@@ -25500,14 +25335,9 @@
       "first_seen": "2026-10-08",
       "full_name": "storytold/photocraft",
       "last_featured": "2026-10-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1398080271,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 14071,
-          "stars": 79629
-        },
         {
           "date": "2026-11-17",
           "forks": 14100,
@@ -25667,6 +25497,11 @@
           "date": "2026-12-20",
           "forks": 14772,
           "stars": 85215
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 14792,
+          "stars": 85299
         }
       ]
     },
@@ -25675,14 +25510,9 @@
       "first_seen": "2026-10-13",
       "full_name": "storytold/pdfcraft",
       "last_featured": "2026-10-26",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1398086162,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 7590,
-          "stars": 20818
-        },
         {
           "date": "2026-11-17",
           "forks": 7623,
@@ -25842,6 +25672,11 @@
           "date": "2026-12-20",
           "forks": 8141,
           "stars": 23994
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 8149,
+          "stars": 24084
         }
       ]
     },
@@ -25850,14 +25685,9 @@
       "first_seen": "2026-10-13",
       "full_name": "storytold/filmcraft",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1398091865,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 7454,
-          "stars": 18361
-        },
         {
           "date": "2026-11-17",
           "forks": 7473,
@@ -26017,6 +25847,11 @@
           "date": "2026-12-20",
           "forks": 7927,
           "stars": 20119
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 7932,
+          "stars": 20160
         }
       ]
     },
@@ -26025,7 +25860,7 @@
       "first_seen": "2026-10-23",
       "full_name": "storytold/vectorcraft",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1398097510,
       "snapshots": [
         {
@@ -26127,6 +25962,11 @@
           "date": "2026-12-20",
           "forks": 5892,
           "stars": 12648
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 5894,
+          "stars": 12663
         }
       ]
     },
@@ -26135,14 +25975,9 @@
       "first_seen": "2026-10-14",
       "full_name": "storytold/lightcraft",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1398185212,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 6113,
-          "stars": 16040
-        },
         {
           "date": "2026-11-17",
           "forks": 6123,
@@ -26292,6 +26127,11 @@
           "date": "2026-12-20",
           "forks": 6376,
           "stars": 17103
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 6381,
+          "stars": 17120
         }
       ]
     },
@@ -26300,7 +26140,7 @@
       "first_seen": "2026-11-28",
       "full_name": "Jakeschincariol/replica-skill",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1403115747,
       "snapshots": [
         {
@@ -26357,6 +26197,11 @@
           "date": "2026-12-20",
           "forks": 2302,
           "stars": 12607
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2307,
+          "stars": 12669
         }
       ]
     },
@@ -26365,7 +26210,7 @@
       "first_seen": "2026-12-16",
       "full_name": "horizon-rust/horizon",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1403446451,
       "snapshots": [
         {
@@ -26392,6 +26237,11 @@
           "date": "2026-12-20",
           "forks": 2579,
           "stars": 15359
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2600,
+          "stars": 15436
         }
       ]
     },
@@ -26400,14 +26250,9 @@
       "first_seen": "2026-10-10",
       "full_name": "openai/math",
       "last_featured": "2026-10-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1407950271,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1991,
-          "stars": 17539
-        },
         {
           "date": "2026-11-17",
           "forks": 1991,
@@ -26567,6 +26412,11 @@
           "date": "2026-12-20",
           "forks": 2290,
           "stars": 21474
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2305,
+          "stars": 21805
         }
       ]
     },
@@ -26575,14 +26425,9 @@
       "first_seen": "2026-10-21",
       "full_name": "google-research/harness2",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1407951147,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2414,
-          "stars": 23998
-        },
         {
           "date": "2026-11-17",
           "forks": 2425,
@@ -26742,6 +26587,11 @@
           "date": "2026-12-20",
           "forks": 3039,
           "stars": 30456
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3079,
+          "stars": 30932
         }
       ]
     },
@@ -26750,14 +26600,9 @@
       "first_seen": "2026-10-15",
       "full_name": "storytold/wordcraft",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1408489772,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4997,
-          "stars": 18082
-        },
         {
           "date": "2026-11-17",
           "forks": 5016,
@@ -26917,6 +26762,11 @@
           "date": "2026-12-20",
           "forks": 5399,
           "stars": 19503
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 5406,
+          "stars": 19538
         }
       ]
     },
@@ -26925,14 +26775,9 @@
       "first_seen": "2026-10-27",
       "full_name": "tangency-labs/solidcraft",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1409246014,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2270,
-          "stars": 16519
-        },
         {
           "date": "2026-11-17",
           "forks": 2305,
@@ -27092,6 +26937,11 @@
           "date": "2026-12-20",
           "forks": 3241,
           "stars": 22259
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3259,
+          "stars": 22360
         }
       ]
     },
@@ -27100,14 +26950,9 @@
       "first_seen": "2026-10-16",
       "full_name": "wheresryan22/anatomy",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1410124849,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2332,
-          "stars": 27506
-        },
         {
           "date": "2026-11-17",
           "forks": 2353,
@@ -27267,6 +27112,11 @@
           "date": "2026-12-20",
           "forks": 2752,
           "stars": 31947
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2760,
+          "stars": 32081
         }
       ]
     },
@@ -27275,7 +27125,7 @@
       "first_seen": "2026-11-21",
       "full_name": "BaaRai/ARTEX",
       "last_featured": "2026-12-07",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1410961834,
       "snapshots": [
         {
@@ -27417,6 +27267,11 @@
           "date": "2026-12-20",
           "forks": 16881,
           "stars": 46873
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 17213,
+          "stars": 47740
         }
       ]
     },
@@ -27425,7 +27280,7 @@
       "first_seen": "2026-12-16",
       "full_name": "twobirdsfly/Hentai-Park",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1413906275,
       "snapshots": [
         {
@@ -27452,6 +27307,11 @@
           "date": "2026-12-20",
           "forks": 2071,
           "stars": 20433
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2135,
+          "stars": 21226
         }
       ]
     },
@@ -27460,7 +27320,7 @@
       "first_seen": "2026-12-13",
       "full_name": "Ray-lea/Argus",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1415551131,
       "snapshots": [
         {
@@ -27497,6 +27357,11 @@
           "date": "2026-12-20",
           "forks": 927,
           "stars": 27663
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 970,
+          "stars": 29213
         }
       ]
     },
@@ -27505,14 +27370,9 @@
       "first_seen": "2026-11-01",
       "full_name": "seedds/nxnative",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1416502082,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2843,
-          "stars": 15717
-        },
         {
           "date": "2026-11-17",
           "forks": 2903,
@@ -27662,6 +27522,11 @@
           "date": "2026-12-20",
           "forks": 3302,
           "stars": 17871
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3307,
+          "stars": 17908
         }
       ]
     },
@@ -27670,7 +27535,7 @@
       "first_seen": "2026-12-16",
       "full_name": "HeyPuter/everything",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1417456983,
       "snapshots": [
         {
@@ -27697,6 +27562,11 @@
           "date": "2026-12-20",
           "forks": 1260,
           "stars": 11216
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1266,
+          "stars": 11243
         }
       ]
     },
@@ -27705,7 +27575,7 @@
       "first_seen": "2026-11-25",
       "full_name": "kingcharleslzy-ai/dsh-purge",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1421822085,
       "snapshots": [
         {
@@ -27797,6 +27667,11 @@
           "date": "2026-12-20",
           "forks": 6183,
           "stars": 20349
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 6212,
+          "stars": 20590
         }
       ]
     },
@@ -27805,14 +27680,9 @@
       "first_seen": "2026-10-22",
       "full_name": "deepseek-ai/DeepInfer",
       "last_featured": "2026-10-26",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1421825221,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3205,
-          "stars": 26078
-        },
         {
           "date": "2026-11-17",
           "forks": 3215,
@@ -27972,6 +27842,11 @@
           "date": "2026-12-20",
           "forks": 3527,
           "stars": 28157
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3532,
+          "stars": 28175
         }
       ]
     },
@@ -27980,7 +27855,7 @@
       "first_seen": "2026-11-26",
       "full_name": "amosblomqvist/learnharness",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1422597771,
       "snapshots": [
         {
@@ -28072,6 +27947,11 @@
           "date": "2026-12-20",
           "forks": 2160,
           "stars": 18545
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2168,
+          "stars": 18653
         }
       ]
     },
@@ -28080,14 +27960,9 @@
       "first_seen": "2026-10-22",
       "full_name": "Gathin23/cleanyourtv",
       "last_featured": "2026-10-26",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1423101235,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 7623,
-          "stars": 58304
-        },
         {
           "date": "2026-11-17",
           "forks": 7676,
@@ -28247,6 +28122,11 @@
           "date": "2026-12-20",
           "forks": 8733,
           "stars": 65531
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 8747,
+          "stars": 65690
         }
       ]
     },
@@ -28255,14 +28135,9 @@
       "first_seen": "2026-10-26",
       "full_name": "Zagitta/gpu-unlock",
       "last_featured": "2026-10-26",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1423892373,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2051,
-          "stars": 19728
-        },
         {
           "date": "2026-11-17",
           "forks": 2094,
@@ -28422,6 +28297,11 @@
           "date": "2026-12-20",
           "forks": 2515,
           "stars": 24353
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2521,
+          "stars": 24419
         }
       ]
     },
@@ -28430,7 +28310,7 @@
       "first_seen": "2026-12-16",
       "full_name": "xiaoyang111222/cn-math-taxonomy",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1424183124,
       "snapshots": [
         {
@@ -28457,6 +28337,11 @@
           "date": "2026-12-20",
           "forks": 3049,
           "stars": 11260
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3061,
+          "stars": 11324
         }
       ]
     },
@@ -28465,7 +28350,7 @@
       "first_seen": "2026-11-22",
       "full_name": "pengchujin/aerial-tv",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1426780056,
       "snapshots": [
         {
@@ -28552,6 +28437,11 @@
           "date": "2026-12-20",
           "forks": 1309,
           "stars": 15083
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1310,
+          "stars": 15113
         }
       ]
     },
@@ -28560,7 +28450,7 @@
       "first_seen": "2026-12-16",
       "full_name": "Jakeschincariol/day-trader-skill",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1427126014,
       "snapshots": [
         {
@@ -28587,6 +28477,11 @@
           "date": "2026-12-20",
           "forks": 3072,
           "stars": 12672
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3117,
+          "stars": 12809
         }
       ]
     },
@@ -28595,7 +28490,7 @@
       "first_seen": "2026-11-29",
       "full_name": "l0ng-ai/openidea",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1428347546,
       "snapshots": [
         {
@@ -28647,6 +28542,11 @@
           "date": "2026-12-20",
           "forks": 1545,
           "stars": 15758
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1561,
+          "stars": 15922
         }
       ]
     },
@@ -28655,13 +28555,18 @@
       "first_seen": "2026-12-20",
       "full_name": "anomalyco/rune",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1429303647,
       "snapshots": [
         {
           "date": "2026-12-20",
           "forks": 580,
           "stars": 12915
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 598,
+          "stars": 13389
         }
       ]
     },
@@ -28670,7 +28575,7 @@
       "first_seen": "2026-11-02",
       "full_name": "rddmwmddr/android-ad-cleaner",
       "last_featured": "2026-11-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1431851693,
       "snapshots": [
         {
@@ -28757,6 +28662,11 @@
           "date": "2026-12-20",
           "forks": 824,
           "stars": 9837
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 824,
+          "stars": 9880
         }
       ]
     },
@@ -28765,14 +28675,9 @@
       "first_seen": "2026-11-02",
       "full_name": "ccch1mneyyy/dsh-Go",
       "last_featured": "2026-11-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1432967563,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1127,
-          "stars": 23826
-        },
         {
           "date": "2026-11-17",
           "forks": 1202,
@@ -28932,6 +28837,11 @@
           "date": "2026-12-20",
           "forks": 2504,
           "stars": 65555
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2562,
+          "stars": 67317
         }
       ]
     },
@@ -28943,11 +28853,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 143328315,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 6230,
-          "stars": 39861
-        },
         {
           "date": "2026-11-17",
           "forks": 6230,
@@ -29015,7 +28920,7 @@
       "first_seen": "2026-12-16",
       "full_name": "havenicec/google-qr-sms-helper",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1434244891,
       "snapshots": [
         {
@@ -29042,6 +28947,11 @@
           "date": "2026-12-20",
           "forks": 1609,
           "stars": 11796
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1615,
+          "stars": 11831
         }
       ]
     },
@@ -29050,7 +28960,7 @@
       "first_seen": "2026-11-02",
       "full_name": "anhao/ai-pose-gallery-zh",
       "last_featured": "2026-11-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1435695423,
       "snapshots": [
         {
@@ -29122,6 +29032,11 @@
           "date": "2026-12-20",
           "forks": 2785,
           "stars": 10768
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2793,
+          "stars": 10794
         }
       ]
     },
@@ -29130,7 +29045,7 @@
       "first_seen": "2026-11-21",
       "full_name": "anefzaoui/misterdownloadmanager",
       "last_featured": "2026-12-07",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1437814166,
       "snapshots": [
         {
@@ -29272,6 +29187,11 @@
           "date": "2026-12-20",
           "forks": 2132,
           "stars": 25912
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2143,
+          "stars": 26143
         }
       ]
     },
@@ -29280,7 +29200,7 @@
       "first_seen": "2026-11-30",
       "full_name": "RoutineMiku/apkstart",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1438478196,
       "snapshots": [
         {
@@ -29327,6 +29247,11 @@
           "date": "2026-12-20",
           "forks": 1218,
           "stars": 13167
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1223,
+          "stars": 13276
         }
       ]
     },
@@ -29335,7 +29260,7 @@
       "first_seen": "2026-12-16",
       "full_name": "wangzan101/Mika",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1438540053,
       "snapshots": [
         {
@@ -29362,6 +29287,11 @@
           "date": "2026-12-20",
           "forks": 2623,
           "stars": 11776
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2643,
+          "stars": 11869
         }
       ]
     },
@@ -29370,14 +29300,9 @@
       "first_seen": "2026-11-02",
       "full_name": "heydamir/unslop",
       "last_featured": "2026-11-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1438623288,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 974,
-          "stars": 16788
-        },
         {
           "date": "2026-11-17",
           "forks": 1010,
@@ -29537,6 +29462,11 @@
           "date": "2026-12-20",
           "forks": 2157,
           "stars": 31962
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2173,
+          "stars": 32289
         }
       ]
     },
@@ -29545,7 +29475,7 @@
       "first_seen": "2026-11-24",
       "full_name": "JuneYaooo/rea-video",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1438661890,
       "snapshots": [
         {
@@ -29662,6 +29592,11 @@
           "date": "2026-12-20",
           "forks": 2883,
           "stars": 20416
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2911,
+          "stars": 20661
         }
       ]
     },
@@ -29670,7 +29605,7 @@
       "first_seen": "2026-12-16",
       "full_name": "patch-gg/pixelfx",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1439372976,
       "snapshots": [
         {
@@ -29697,6 +29632,11 @@
           "date": "2026-12-20",
           "forks": 1666,
           "stars": 13341
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1678,
+          "stars": 13459
         }
       ]
     },
@@ -29705,14 +29645,9 @@
       "first_seen": "2026-11-02",
       "full_name": "deepseek-ai/dsh-superagent-prototype",
       "last_featured": "2026-11-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1440705679,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2851,
-          "stars": 23310
-        },
         {
           "date": "2026-11-17",
           "forks": 2891,
@@ -29872,6 +29807,11 @@
           "date": "2026-12-20",
           "forks": 3270,
           "stars": 25618
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3271,
+          "stars": 25633
         }
       ]
     },
@@ -29880,7 +29820,7 @@
       "first_seen": "2026-11-29",
       "full_name": "zortos293/Lichii",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1440927503,
       "snapshots": [
         {
@@ -29932,6 +29872,11 @@
           "date": "2026-12-20",
           "forks": 1697,
           "stars": 10979
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1697,
+          "stars": 10992
         }
       ]
     },
@@ -29940,14 +29885,9 @@
       "first_seen": "2026-11-09",
       "full_name": "storytold/craft-anything",
       "last_featured": "2026-11-09",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1440956372,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 6834,
-          "stars": 33830
-        },
         {
           "date": "2026-11-17",
           "forks": 7057,
@@ -30107,6 +30047,11 @@
           "date": "2026-12-20",
           "forks": 10650,
           "stars": 54177
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 10692,
+          "stars": 54433
         }
       ]
     },
@@ -30115,7 +30060,7 @@
       "first_seen": "2026-12-16",
       "full_name": "Lee-xeo/Claude-Cage",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1440971520,
       "snapshots": [
         {
@@ -30142,6 +30087,11 @@
           "date": "2026-12-20",
           "forks": 1394,
           "stars": 12080
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1405,
+          "stars": 12144
         }
       ]
     },
@@ -30150,7 +30100,7 @@
       "first_seen": "2026-11-23",
       "full_name": "libracoder/kiri",
       "last_featured": "2026-12-14",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1443186633,
       "snapshots": [
         {
@@ -30272,6 +30222,11 @@
           "date": "2026-12-20",
           "forks": 922,
           "stars": 18459
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 926,
+          "stars": 18539
         }
       ]
     },
@@ -30280,7 +30235,7 @@
       "first_seen": "2026-11-27",
       "full_name": "Minireel/HGhub",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1444372497,
       "snapshots": [
         {
@@ -30342,6 +30297,11 @@
           "date": "2026-12-20",
           "forks": 9984,
           "stars": 15052
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 9998,
+          "stars": 15118
         }
       ]
     },
@@ -30350,7 +30310,7 @@
       "first_seen": "2026-11-27",
       "full_name": "janestreet/agent_skills",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1444573070,
       "snapshots": [
         {
@@ -30457,6 +30417,11 @@
           "date": "2026-12-20",
           "forks": 1440,
           "stars": 20666
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1449,
+          "stars": 20868
         }
       ]
     },
@@ -30468,11 +30433,6 @@
       "last_seen": "2026-12-17",
       "repo_id": 144849757,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2480,
-          "stars": 18395
-        },
         {
           "date": "2026-11-17",
           "forks": 2480,
@@ -30555,7 +30515,7 @@
       "first_seen": "2026-12-16",
       "full_name": "ersinkoc/phonebox",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1449548089,
       "snapshots": [
         {
@@ -30582,6 +30542,11 @@
           "date": "2026-12-20",
           "forks": 1819,
           "stars": 18434
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1838,
+          "stars": 18690
         }
       ]
     },
@@ -30590,7 +30555,7 @@
       "first_seen": "2026-12-16",
       "full_name": "gelenmedya/rustyfiles",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1449695486,
       "snapshots": [
         {
@@ -30617,6 +30582,11 @@
           "date": "2026-12-20",
           "forks": 942,
           "stars": 15796
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 992,
+          "stars": 16841
         }
       ]
     },
@@ -30625,7 +30595,7 @@
       "first_seen": "2026-12-16",
       "full_name": "Koimsurai/Arke",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1450525814,
       "snapshots": [
         {
@@ -30652,6 +30622,11 @@
           "date": "2026-12-20",
           "forks": 812,
           "stars": 19758
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 862,
+          "stars": 21295
         }
       ]
     },
@@ -30690,7 +30665,7 @@
       "first_seen": "2026-11-23",
       "full_name": "erkamyaman/rust-anything",
       "last_featured": "2026-11-23",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1459971684,
       "snapshots": [
         {
@@ -30782,6 +30757,11 @@
           "date": "2026-12-20",
           "forks": 1490,
           "stars": 17616
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1497,
+          "stars": 17747
         }
       ]
     },
@@ -30790,7 +30770,7 @@
       "first_seen": "2026-12-16",
       "full_name": "microsoft/FreeHand",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1461163610,
       "snapshots": [
         {
@@ -30817,6 +30797,11 @@
           "date": "2026-12-20",
           "forks": 1130,
           "stars": 13681
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1153,
+          "stars": 13863
         }
       ]
     },
@@ -30870,7 +30855,7 @@
       "first_seen": "2026-08-13",
       "full_name": "codelucas/newspaper",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 14681876,
       "snapshots": [
         {
@@ -30902,6 +30887,11 @@
           "date": "2026-12-20",
           "forks": 2096,
           "stars": 15197
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2096,
+          "stars": 15198
         }
       ]
     },
@@ -30950,13 +30940,18 @@
       "first_seen": "2026-12-20",
       "full_name": "rokartur/rscode",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1471593203,
       "snapshots": [
         {
           "date": "2026-12-20",
           "forks": 819,
           "stars": 13806
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 851,
+          "stars": 14181
         }
       ]
     },
@@ -30980,7 +30975,7 @@
       "first_seen": "2026-12-12",
       "full_name": "wrong-nebula/sculta",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1481116531,
       "snapshots": [
         {
@@ -31022,6 +31017,11 @@
           "date": "2026-12-20",
           "forks": 2542,
           "stars": 33188
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2604,
+          "stars": 34125
         }
       ]
     },
@@ -31050,7 +31050,7 @@
       "first_seen": "2026-12-16",
       "full_name": "skuza-oss/vodka",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1486230957,
       "snapshots": [
         {
@@ -31077,6 +31077,11 @@
           "date": "2026-12-20",
           "forks": 1792,
           "stars": 15020
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1919,
+          "stars": 16107
         }
       ]
     },
@@ -31085,7 +31090,7 @@
       "first_seen": "2026-12-16",
       "full_name": "tiann/iDroid",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1489890511,
       "snapshots": [
         {
@@ -31112,6 +31117,11 @@
           "date": "2026-12-20",
           "forks": 1941,
           "stars": 17067
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2010,
+          "stars": 17702
         }
       ]
     },
@@ -31120,7 +31130,7 @@
       "first_seen": "2026-12-19",
       "full_name": "walidboulanouar/freefall",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1497050842,
       "snapshots": [
         {
@@ -31132,6 +31142,11 @@
           "date": "2026-12-20",
           "forks": 5778,
           "stars": 33845
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 6160,
+          "stars": 36190
         }
       ]
     },
@@ -31140,13 +31155,18 @@
       "first_seen": "2026-12-20",
       "full_name": "anthropics/rattle",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 1500835946,
       "snapshots": [
         {
           "date": "2026-12-20",
           "forks": 1473,
           "stars": 21029
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1984,
+          "stars": 25844
         }
       ]
     },
@@ -31274,11 +31294,6 @@
       "repo_id": 159152904,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 16219,
-          "stars": 48493
-        },
-        {
           "date": "2026-11-17",
           "forks": 16218,
           "stars": 48500
@@ -31398,11 +31413,6 @@
       "repo_id": 165041732,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 4179,
-          "stars": 26029
-        },
-        {
           "date": "2026-11-17",
           "forks": 4179,
           "stars": 26030
@@ -31469,7 +31479,7 @@
       "first_seen": "2026-12-01",
       "full_name": "crawlab-team/crawlab",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 169948217,
       "snapshots": [
         {
@@ -31491,6 +31501,11 @@
           "date": "2026-12-20",
           "forks": 1884,
           "stars": 12307
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1884,
+          "stars": 12310
         }
       ]
     },
@@ -31499,14 +31514,9 @@
       "first_seen": "2026-08-25",
       "full_name": "leon-ai/leon",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 169975410,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1483,
-          "stars": 17685
-        },
         {
           "date": "2026-11-17",
           "forks": 1485,
@@ -31581,6 +31591,11 @@
           "date": "2026-12-20",
           "forks": 1500,
           "stars": 17791
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1501,
+          "stars": 17793
         }
       ]
     },
@@ -31589,7 +31604,7 @@
       "first_seen": "2026-08-13",
       "full_name": "seleniumbase/SeleniumBase",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 17420614,
       "snapshots": [
         {
@@ -31656,6 +31671,11 @@
           "date": "2026-12-20",
           "forks": 1614,
           "stars": 13345
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1615,
+          "stars": 13346
         }
       ]
     },
@@ -31774,14 +31794,9 @@
       "first_seen": "2026-08-16",
       "full_name": "Budibase/budibase",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 190729906,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2239,
-          "stars": 28420
-        },
         {
           "date": "2026-11-17",
           "forks": 2237,
@@ -31906,6 +31921,11 @@
           "date": "2026-12-20",
           "forks": 2242,
           "stars": 28479
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2242,
+          "stars": 28482
         }
       ]
     },
@@ -31914,14 +31934,9 @@
       "first_seen": "2026-08-19",
       "full_name": "n8n-io/n8n",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 193215554,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 61536,
-          "stars": 210602
-        },
         {
           "date": "2026-11-17",
           "forks": 61532,
@@ -32041,6 +32056,11 @@
           "date": "2026-12-20",
           "forks": 61898,
           "stars": 214697
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 61905,
+          "stars": 214794
         }
       ]
     },
@@ -32052,11 +32072,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 198674674,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1596,
-          "stars": 25278
-        },
         {
           "date": "2026-11-17",
           "forks": 1596,
@@ -32144,14 +32159,9 @@
       "first_seen": "2026-08-25",
       "full_name": "kestra-io/kestra",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 204164353,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3528,
-          "stars": 30236
-        },
         {
           "date": "2026-11-17",
           "forks": 3535,
@@ -32276,6 +32286,11 @@
           "date": "2026-12-20",
           "forks": 3560,
           "stars": 30554
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3560,
+          "stars": 30555
         }
       ]
     },
@@ -32287,11 +32302,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 205679232,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 7105,
-          "stars": 25134
-        },
         {
           "date": "2026-11-17",
           "forks": 7104,
@@ -32363,11 +32373,6 @@
       "repo_id": 212037775,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 3578,
-          "stars": 23350
-        },
-        {
           "date": "2026-11-17",
           "forks": 3577,
           "stars": 23361
@@ -32434,7 +32439,7 @@
       "first_seen": "2026-09-26",
       "full_name": "robotframework/robotframework",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 21273155,
       "snapshots": [
         {
@@ -32491,6 +32496,11 @@
           "date": "2026-12-20",
           "forks": 2596,
           "stars": 12027
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2597,
+          "stars": 12027
         }
       ]
     },
@@ -32517,11 +32527,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 221654678,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3469,
-          "stars": 27012
-        },
         {
           "date": "2026-11-17",
           "forks": 3478,
@@ -32594,14 +32599,9 @@
       "first_seen": "2026-08-25",
       "full_name": "microsoft/playwright",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 221981891,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 6885,
-          "stars": 100270
-        },
         {
           "date": "2026-11-17",
           "forks": 6899,
@@ -32686,6 +32686,11 @@
           "date": "2026-12-20",
           "forks": 7244,
           "stars": 102930
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 7254,
+          "stars": 102995
         }
       ]
     },
@@ -32694,14 +32699,9 @@
       "first_seen": "2026-08-25",
       "full_name": "dagger/dagger",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 222824662,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 957,
-          "stars": 16620
-        },
         {
           "date": "2026-11-17",
           "forks": 961,
@@ -32776,6 +32776,11 @@
           "date": "2026-12-20",
           "forks": 978,
           "stars": 16713
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 978,
+          "stars": 16718
         }
       ]
     },
@@ -32787,11 +32792,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 225260962,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 998,
-          "stars": 16706
-        },
         {
           "date": "2026-11-17",
           "forks": 1000,
@@ -32849,7 +32849,7 @@
       "first_seen": "2026-10-27",
       "full_name": "webdriverio/webdriverio",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 2296970,
       "snapshots": [
         {
@@ -32901,6 +32901,11 @@
           "date": "2026-12-20",
           "forks": 2727,
           "stars": 9906
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2726,
+          "stars": 9906
         }
       ]
     },
@@ -32929,7 +32934,7 @@
       "first_seen": "2026-08-27",
       "full_name": "octalmage/robotjs",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 23515024,
       "snapshots": [
         {
@@ -32981,6 +32986,11 @@
           "date": "2026-12-20",
           "forks": 1002,
           "stars": 12781
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1002,
+          "stars": 12782
         }
       ]
     },
@@ -32989,7 +32999,7 @@
       "first_seen": "2026-09-26",
       "full_name": "PipedreamHQ/pipedream",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 235468657,
       "snapshots": [
         {
@@ -33046,6 +33056,11 @@
           "date": "2026-12-20",
           "forks": 5946,
           "stars": 11814
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 5949,
+          "stars": 11814
         }
       ]
     },
@@ -33057,11 +33072,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 235901813,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3685,
-          "stars": 40811
-        },
         {
           "date": "2026-11-17",
           "forks": 3691,
@@ -33174,14 +33184,9 @@
       "first_seen": "2026-08-25",
       "full_name": "semantic-release/semantic-release",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 24063576,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1807,
-          "stars": 24173
-        },
         {
           "date": "2026-11-17",
           "forks": 1807,
@@ -33266,6 +33271,11 @@
           "date": "2026-12-20",
           "forks": 1811,
           "stars": 24238
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1811,
+          "stars": 24239
         }
       ]
     },
@@ -33314,7 +33324,7 @@
       "first_seen": "2026-11-23",
       "full_name": "Hammerspoon/hammerspoon",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 24956772,
       "snapshots": [
         {
@@ -33371,6 +33381,11 @@
           "date": "2026-12-20",
           "forks": 742,
           "stars": 16579
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 742,
+          "stars": 16584
         }
       ]
     },
@@ -33379,7 +33394,7 @@
       "first_seen": "2026-08-13",
       "full_name": "cheeriojs/cheerio",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 2541284,
       "snapshots": [
         {
@@ -33441,6 +33456,11 @@
           "date": "2026-12-20",
           "forks": 1767,
           "stars": 30572
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1768,
+          "stars": 30573
         }
       ]
     },
@@ -33469,7 +33489,7 @@
       "first_seen": "2026-08-13",
       "full_name": "g1879/DrissionPage",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 265810847,
       "snapshots": [
         {
@@ -33551,6 +33571,11 @@
           "date": "2026-12-20",
           "forks": 1136,
           "stars": 12613
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1136,
+          "stars": 12614
         }
       ]
     },
@@ -33562,11 +33587,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 26783295,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 5243,
-          "stars": 44382
-        },
         {
           "date": "2026-11-17",
           "forks": 5241,
@@ -33649,14 +33669,9 @@
       "first_seen": "2026-08-25",
       "full_name": "fastlane/fastlane",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 27442967,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 6057,
-          "stars": 42390
-        },
         {
           "date": "2026-11-17",
           "forks": 6057,
@@ -33741,6 +33756,11 @@
           "date": "2026-12-20",
           "forks": 6079,
           "stars": 42673
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 6078,
+          "stars": 42679
         }
       ]
     },
@@ -33779,14 +33799,9 @@
       "first_seen": "2026-08-25",
       "full_name": "appsmithorg/appsmith",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 275993885,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4844,
-          "stars": 41254
-        },
         {
           "date": "2026-11-17",
           "forks": 4846,
@@ -33871,6 +33886,11 @@
           "date": "2026-12-20",
           "forks": 4867,
           "stars": 41389
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 4866,
+          "stars": 41391
         }
       ]
     },
@@ -33879,14 +33899,9 @@
       "first_seen": "2026-08-25",
       "full_name": "microsoft/playwright-python",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 276414382,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1257,
-          "stars": 15110
-        },
         {
           "date": "2026-11-17",
           "forks": 1258,
@@ -33951,6 +33966,11 @@
           "date": "2026-12-20",
           "forks": 1269,
           "stars": 15186
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1269,
+          "stars": 15189
         }
       ]
     },
@@ -34009,7 +34029,7 @@
       "first_seen": "2026-09-28",
       "full_name": "NaiboWang/EasySpider",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 280567579,
       "snapshots": [
         {
@@ -34081,6 +34101,11 @@
           "date": "2026-12-20",
           "forks": 5390,
           "stars": 44846
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 5390,
+          "stars": 44848
         }
       ]
     },
@@ -34187,11 +34212,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 291438522,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3116,
-          "stars": 47245
-        },
         {
           "date": "2026-11-17",
           "forks": 3121,
@@ -34339,14 +34359,9 @@
       "first_seen": "2026-08-25",
       "full_name": "gradle/gradle",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 302322,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 5260,
-          "stars": 18938
-        },
         {
           "date": "2026-11-17",
           "forks": 5260,
@@ -34431,6 +34446,11 @@
           "date": "2026-12-20",
           "forks": 5227,
           "stars": 18982
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 5228,
+          "stars": 18981
         }
       ]
     },
@@ -34502,11 +34522,6 @@
       "last_seen": "2026-12-05",
       "repo_id": 306366900,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1921,
-          "stars": 14864
-        },
         {
           "date": "2026-11-17",
           "forks": 1924,
@@ -34589,7 +34604,7 @@
       "first_seen": "2026-12-11",
       "full_name": "cypress-io/cypress",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 31629751,
       "snapshots": [
         {
@@ -34636,6 +34651,11 @@
           "date": "2026-12-20",
           "forks": 3562,
           "stars": 51079
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3563,
+          "stars": 51083
         }
       ]
     },
@@ -34707,11 +34727,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 326404870,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2604,
-          "stars": 32652
-        },
         {
           "date": "2026-11-17",
           "forks": 2606,
@@ -34793,11 +34808,6 @@
       "repo_id": 333483116,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 2250,
-          "stars": 35824
-        },
-        {
           "date": "2026-11-17",
           "forks": 2256,
           "stars": 35857
@@ -34864,14 +34874,9 @@
       "first_seen": "2026-08-25",
       "full_name": "apache/airflow",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 33884891,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 18363,
-          "stars": 47490
-        },
         {
           "date": "2026-11-17",
           "forks": 18375,
@@ -34956,6 +34961,11 @@
           "date": "2026-12-20",
           "forks": 18649,
           "stars": 47988
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 18654,
+          "stars": 48000
         }
       ]
     },
@@ -35002,11 +35012,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 352933140,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 5508,
-          "stars": 41229
-        },
         {
           "date": "2026-11-17",
           "forks": 5509,
@@ -35084,14 +35089,9 @@
       "first_seen": "2026-08-25",
       "full_name": "ImageMagick/ImageMagick",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 35780977,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1708,
-          "stars": 17859
-        },
         {
           "date": "2026-11-17",
           "forks": 1709,
@@ -35166,6 +35166,11 @@
           "date": "2026-12-20",
           "forks": 1742,
           "stars": 18116
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1743,
+          "stars": 18119
         }
       ]
     },
@@ -35254,14 +35259,9 @@
       "first_seen": "2026-08-25",
       "full_name": "ansible/ansible",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 3638964,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 24471,
-          "stars": 71490
-        },
         {
           "date": "2026-11-17",
           "forks": 24464,
@@ -35346,6 +35346,11 @@
           "date": "2026-12-20",
           "forks": 24337,
           "stars": 71845
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 24337,
+          "stars": 71862
         }
       ]
     },
@@ -35444,7 +35449,7 @@
       "first_seen": "2026-08-27",
       "full_name": "AutoHotkey/AutoHotkey",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 385065,
       "snapshots": [
         {
@@ -35501,6 +35506,11 @@
           "date": "2026-12-20",
           "forks": 1214,
           "stars": 13664
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1214,
+          "stars": 13670
         }
       ]
     },
@@ -35512,11 +35522,6 @@
       "last_seen": "2026-12-06",
       "repo_id": 391740664,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2516,
-          "stars": 15783
-        },
         {
           "date": "2026-11-17",
           "forks": 2521,
@@ -35544,7 +35549,7 @@
       "first_seen": "2026-12-18",
       "full_name": "khoj-ai/khoj",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 396569538,
       "snapshots": [
         {
@@ -35561,6 +35566,11 @@
           "date": "2026-12-20",
           "forks": 2610,
           "stars": 38497
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2609,
+          "stars": 38506
         }
       ]
     },
@@ -35572,11 +35582,6 @@
       "last_seen": "2026-12-16",
       "repo_id": 413918947,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2491,
-          "stars": 31351
-        },
         {
           "date": "2026-11-17",
           "forks": 2494,
@@ -35694,14 +35699,9 @@
       "first_seen": "2026-09-15",
       "full_name": "Evil0ctal/Douyin_TikTok_Download_API",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 425387994,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2970,
-          "stars": 21416
-        },
         {
           "date": "2026-11-17",
           "forks": 2976,
@@ -35831,6 +35831,11 @@
           "date": "2026-12-20",
           "forks": 3050,
           "stars": 21996
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3052,
+          "stars": 22024
         }
       ]
     },
@@ -35959,7 +35964,7 @@
       "first_seen": "2026-08-27",
       "full_name": "JustArchiNET/ArchiSteamFarm",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 44897462,
       "snapshots": [
         {
@@ -36016,6 +36021,11 @@
           "date": "2026-12-20",
           "forks": 1131,
           "stars": 13925
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1131,
+          "stars": 13928
         }
       ]
     },
@@ -36024,13 +36034,18 @@
       "first_seen": "2026-12-20",
       "full_name": "immich-app/immich",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 455229168,
       "snapshots": [
         {
           "date": "2026-12-20",
           "forks": 7956,
           "stars": 122330
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 7980,
+          "stars": 122985
         }
       ]
     },
@@ -36039,7 +36054,7 @@
       "first_seen": "2026-10-23",
       "full_name": "blacklanternsecurity/bbot",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 468957086,
       "snapshots": [
         {
@@ -36096,6 +36111,11 @@
           "date": "2026-12-20",
           "forks": 1121,
           "stars": 11652
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1122,
+          "stars": 11658
         }
       ]
     },
@@ -36104,14 +36124,9 @@
       "first_seen": "2026-08-25",
       "full_name": "mobile-dev-inc/Maestro",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 476427476,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1022,
-          "stars": 16415
-        },
         {
           "date": "2026-11-17",
           "forks": 1023,
@@ -36186,6 +36201,11 @@
           "date": "2026-12-20",
           "forks": 1065,
           "stars": 16780
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1065,
+          "stars": 16787
         }
       ]
     },
@@ -36203,14 +36223,9 @@
       "first_seen": "2026-08-25",
       "full_name": "hashicorp/vagrant",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 481872,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4490,
-          "stars": 27231
-        },
         {
           "date": "2026-11-17",
           "forks": 4491,
@@ -36295,6 +36310,11 @@
           "date": "2026-12-20",
           "forks": 4420,
           "stars": 27249
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 4419,
+          "stars": 27249
         }
       ]
     },
@@ -36303,14 +36323,9 @@
       "first_seen": "2026-08-25",
       "full_name": "acmesh-official/acme.sh",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 48610662,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 5713,
-          "stars": 47960
-        },
         {
           "date": "2026-11-17",
           "forks": 5713,
@@ -36395,6 +36410,11 @@
           "date": "2026-12-20",
           "forks": 5723,
           "stars": 48072
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 5724,
+          "stars": 48073
         }
       ]
     },
@@ -36657,11 +36677,6 @@
       "repo_id": 522158088,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 10436,
-          "stars": 47946
-        },
-        {
           "date": "2026-11-17",
           "forks": 10434,
           "stars": 47960
@@ -36728,14 +36743,9 @@
       "first_seen": "2026-08-25",
       "full_name": "ImranR98/Obtainium",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 523534328,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 701,
-          "stars": 21567
-        },
         {
           "date": "2026-11-17",
           "forks": 701,
@@ -36820,6 +36830,11 @@
           "date": "2026-12-20",
           "forks": 762,
           "stars": 22835
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 767,
+          "stars": 22884
         }
       ]
     },
@@ -36888,14 +36903,9 @@
       "first_seen": "2026-08-25",
       "full_name": "netbox-community/netbox",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 52796596,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3234,
-          "stars": 21884
-        },
         {
           "date": "2026-11-17",
           "forks": 3234,
@@ -36980,6 +36990,11 @@
           "date": "2026-12-20",
           "forks": 3232,
           "stars": 22151
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3232,
+          "stars": 22156
         }
       ]
     },
@@ -36988,14 +37003,9 @@
       "first_seen": "2026-08-25",
       "full_name": "usebruno/bruno",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 542284380,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3106,
-          "stars": 48400
-        },
         {
           "date": "2026-11-17",
           "forks": 3111,
@@ -37080,6 +37090,11 @@
           "date": "2026-12-20",
           "forks": 3280,
           "stars": 48920
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3284,
+          "stars": 48938
         }
       ]
     },
@@ -37091,11 +37106,6 @@
       "last_seen": "2026-12-12",
       "repo_id": 543101941,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2361,
-          "stars": 26129
-        },
         {
           "date": "2026-11-17",
           "forks": 2538,
@@ -37232,11 +37242,6 @@
       "repo_id": 569959091,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 2129,
-          "stars": 21036
-        },
-        {
           "date": "2026-11-17",
           "forks": 2132,
           "stars": 21053
@@ -37303,14 +37308,9 @@
       "first_seen": "2026-08-16",
       "full_name": "triggerdotdev/trigger.dev",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 572570113,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1534,
-          "stars": 16769
-        },
         {
           "date": "2026-11-17",
           "forks": 1534,
@@ -37425,6 +37425,11 @@
           "date": "2026-12-20",
           "forks": 1579,
           "stars": 16986
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1580,
+          "stars": 16993
         }
       ]
     },
@@ -37433,14 +37438,9 @@
       "first_seen": "2026-08-16",
       "full_name": "activepieces/activepieces",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 573661753,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4467,
-          "stars": 25547
-        },
         {
           "date": "2026-11-17",
           "forks": 4480,
@@ -37570,6 +37570,11 @@
           "date": "2026-12-20",
           "forks": 4705,
           "stars": 26201
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 4709,
+          "stars": 26217
         }
       ]
     },
@@ -37578,7 +37583,7 @@
       "first_seen": "2026-12-10",
       "full_name": "langbot-app/LangBot",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 575321313,
       "snapshots": [
         {
@@ -37630,6 +37635,11 @@
           "date": "2026-12-20",
           "forks": 2434,
           "stars": 26094
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2460,
+          "stars": 26325
         }
       ]
     },
@@ -37641,11 +37651,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 575865240,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3587,
-          "stars": 46997
-        },
         {
           "date": "2026-11-17",
           "forks": 3602,
@@ -37743,14 +37748,9 @@
       "first_seen": "2026-08-25",
       "full_name": "lightpanda-io/browser",
       "last_featured": "2026-11-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 598667202,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2119,
-          "stars": 42098
-        },
         {
           "date": "2026-11-17",
           "forks": 2128,
@@ -37835,6 +37835,11 @@
           "date": "2026-12-20",
           "forks": 2232,
           "stars": 43525
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2232,
+          "stars": 43568
         }
       ]
     },
@@ -37846,11 +37851,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 600596928,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 9711,
-          "stars": 47161
-        },
         {
           "date": "2026-11-17",
           "forks": 9725,
@@ -37921,11 +37921,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 605673387,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 7383,
-          "stars": 30040
-        },
         {
           "date": "2026-11-17",
           "forks": 7384,
@@ -38068,7 +38063,7 @@
       "first_seen": "2026-12-05",
       "full_name": "Significant-Gravitas/AutoGPT",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 614765452,
       "snapshots": [
         {
@@ -38145,6 +38140,11 @@
           "date": "2026-12-20",
           "forks": 45773,
           "stars": 188624
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 45768,
+          "stars": 188650
         }
       ]
     },
@@ -38156,11 +38156,6 @@
       "last_seen": "2026-12-13",
       "repo_id": 615510678,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2146,
-          "stars": 18034
-        },
         {
           "date": "2026-12-03",
           "forks": 2162,
@@ -38216,11 +38211,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 615869301,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4609,
-          "stars": 50384
-        },
         {
           "date": "2026-11-17",
           "forks": 4613,
@@ -38288,14 +38278,9 @@
       "first_seen": "2026-08-18",
       "full_name": "langgenius/dify",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 626805178,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 25512,
-          "stars": 161223
-        },
         {
           "date": "2026-11-17",
           "forks": 25517,
@@ -38415,6 +38400,11 @@
           "date": "2026-12-20",
           "forks": 25899,
           "stars": 163356
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 25904,
+          "stars": 163418
         }
       ]
     },
@@ -38423,7 +38413,7 @@
       "first_seen": "2026-08-13",
       "full_name": "gosom/google-maps-scraper",
       "last_featured": null,
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-21",
       "repo_id": 631285104,
       "snapshots": [
         {
@@ -38475,6 +38465,11 @@
           "date": "2026-12-01",
           "forks": 1357,
           "stars": 8545
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1420,
+          "stars": 8877
         }
       ]
     },
@@ -38486,11 +38481,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 635240594,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 7626,
-          "stars": 57635
-        },
         {
           "date": "2026-11-17",
           "forks": 7628,
@@ -38562,11 +38552,6 @@
       "repo_id": 638951438,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 1957,
-          "stars": 23439
-        },
-        {
           "date": "2026-11-17",
           "forks": 1959,
           "stars": 23446
@@ -38633,14 +38618,9 @@
       "first_seen": "2026-08-24",
       "full_name": "assafelovic/gpt-researcher",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 639835356,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4228,
-          "stars": 30712
-        },
         {
           "date": "2026-11-17",
           "forks": 4233,
@@ -38755,6 +38735,11 @@
           "date": "2026-12-20",
           "forks": 4340,
           "stars": 31250
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 4346,
+          "stars": 31262
         }
       ]
     },
@@ -38766,11 +38751,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 643445235,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 16333,
-          "stars": 85582
-        },
         {
           "date": "2026-11-17",
           "forks": 16345,
@@ -38841,11 +38821,6 @@
       "last_seen": "2026-12-16",
       "repo_id": 644686905,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 5566,
-          "stars": 36485
-        },
         {
           "date": "2026-11-17",
           "forks": 5568,
@@ -39027,11 +39002,6 @@
       "repo_id": 656227652,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 3045,
-          "stars": 28362
-        },
-        {
           "date": "2026-11-17",
           "forks": 3045,
           "stars": 28364
@@ -39162,11 +39132,6 @@
       "repo_id": 666299222,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 5948,
-          "stars": 68894
-        },
-        {
           "date": "2026-11-17",
           "forks": 5950,
           "stars": 68897
@@ -39238,14 +39203,9 @@
       "first_seen": "2026-08-13",
       "full_name": "apify/crawlee",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 66670819,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1767,
-          "stars": 26457
-        },
         {
           "date": "2026-11-17",
           "forks": 1771,
@@ -39365,6 +39325,11 @@
           "date": "2026-12-20",
           "forks": 1818,
           "stars": 26797
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1816,
+          "stars": 26808
         }
       ]
     },
@@ -39376,11 +39341,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 667110339,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3366,
-          "stars": 40329
-        },
         {
           "date": "2026-11-17",
           "forks": 3368,
@@ -39451,11 +39411,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 66841911,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2002,
-          "stars": 21138
-        },
         {
           "date": "2026-11-17",
           "forks": 2005,
@@ -39658,14 +39613,9 @@
       "first_seen": "2026-08-25",
       "full_name": "babalae/better-genshin-impact",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 683560668,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1346,
-          "stars": 18070
-        },
         {
           "date": "2026-11-17",
           "forks": 1353,
@@ -39750,6 +39700,11 @@
           "date": "2026-12-20",
           "forks": 1440,
           "stars": 18950
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1442,
+          "stars": 18997
         }
       ]
     },
@@ -39791,11 +39746,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 68968979,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1358,
-          "stars": 18952
-        },
         {
           "date": "2026-11-17",
           "forks": 1358,
@@ -39863,7 +39813,7 @@
       "first_seen": "2026-10-23",
       "full_name": "go-vgo/robotgo",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 69269563,
       "snapshots": [
         {
@@ -39920,6 +39870,11 @@
           "date": "2026-12-20",
           "forks": 967,
           "stars": 10921
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 967,
+          "stars": 10920
         }
       ]
     },
@@ -39928,14 +39883,9 @@
       "first_seen": "2026-10-18",
       "full_name": "InstaPy/InstaPy",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 69290591,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3896,
-          "stars": 18409
-        },
         {
           "date": "2026-11-17",
           "forks": 3896,
@@ -39985,6 +39935,11 @@
           "date": "2026-12-20",
           "forks": 3899,
           "stars": 18510
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3900,
+          "stars": 18515
         }
       ]
     },
@@ -39996,11 +39951,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 701547123,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 23087,
-          "stars": 158765
-        },
         {
           "date": "2026-11-17",
           "forks": 23090,
@@ -40093,14 +40043,9 @@
       "first_seen": "2026-08-13",
       "full_name": "getmaxun/maxun",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 709027512,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1592,
-          "stars": 18474
-        },
         {
           "date": "2026-11-17",
           "forks": 1591,
@@ -40220,6 +40165,11 @@
           "date": "2026-12-20",
           "forks": 1619,
           "stars": 18666
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1618,
+          "stars": 18668
         }
       ]
     },
@@ -40352,11 +40302,6 @@
       "repo_id": 728981719,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 1073,
-          "stars": 32474
-        },
-        {
           "date": "2026-11-17",
           "forks": 1074,
           "stars": 32476
@@ -40458,7 +40403,7 @@
       "first_seen": "2026-08-13",
       "full_name": "apify/crawlee-python",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 741365632,
       "snapshots": [
         {
@@ -40545,6 +40490,11 @@
           "date": "2026-12-20",
           "forks": 860,
           "stars": 9731
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 861,
+          "stars": 9732
         }
       ]
     },
@@ -40556,11 +40506,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 742244656,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3862,
-          "stars": 36052
-        },
         {
           "date": "2026-11-17",
           "forks": 3871,
@@ -40657,11 +40602,6 @@
       "repo_id": 750678695,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 1554,
-          "stars": 18406
-        },
-        {
           "date": "2026-11-17",
           "forks": 1554,
           "stars": 18409
@@ -40743,14 +40683,9 @@
       "first_seen": "2026-08-25",
       "full_name": "appium/appium",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 7530570,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 6308,
-          "stars": 22221
-        },
         {
           "date": "2026-11-17",
           "forks": 6308,
@@ -40835,6 +40770,11 @@
           "date": "2026-12-20",
           "forks": 6313,
           "stars": 22363
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 6314,
+          "stars": 22363
         }
       ]
     },
@@ -40846,11 +40786,6 @@
       "last_seen": "2026-12-17",
       "repo_id": 758197374,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1555,
-          "stars": 18334
-        },
         {
           "date": "2026-11-17",
           "forks": 1556,
@@ -40928,14 +40863,9 @@
       "first_seen": "2026-08-12",
       "full_name": "SeleniumHQ/selenium",
       "last_featured": "2026-08-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 7613257,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 8730,
-          "stars": 34587
-        },
         {
           "date": "2026-11-17",
           "forks": 8730,
@@ -41040,6 +40970,11 @@
           "date": "2026-12-20",
           "forks": 8746,
           "stars": 34666
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 8745,
+          "stars": 34673
         }
       ]
     },
@@ -41051,11 +40986,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 762304524,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4952,
-          "stars": 31090
-        },
         {
           "date": "2026-11-17",
           "forks": 4955,
@@ -41133,14 +41063,9 @@
       "first_seen": "2026-08-25",
       "full_name": "Skyvern-AI/skyvern",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 764723738,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2242,
-          "stars": 23428
-        },
         {
           "date": "2026-11-17",
           "forks": 2244,
@@ -41225,6 +41150,11 @@
           "date": "2026-12-20",
           "forks": 2287,
           "stars": 23720
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2285,
+          "stars": 23725
         }
       ]
     },
@@ -41236,11 +41166,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 765083837,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 6939,
-          "stars": 83706
-        },
         {
           "date": "2026-11-17",
           "forks": 6944,
@@ -41308,14 +41233,9 @@
       "first_seen": "2026-08-25",
       "full_name": "renovatebot/renovate",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 76734068,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3445,
-          "stars": 23131
-        },
         {
           "date": "2026-11-17",
           "forks": 3449,
@@ -41400,6 +41320,11 @@
           "date": "2026-12-20",
           "forks": 3550,
           "stars": 23572
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3551,
+          "stars": 23583
         }
       ]
     },
@@ -41420,11 +41345,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 771350543,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2108,
-          "stars": 18272
-        },
         {
           "date": "2026-11-17",
           "forks": 2115,
@@ -41506,11 +41426,6 @@
       "repo_id": 77145066,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 1791,
-          "stars": 16138
-        },
-        {
           "date": "2026-11-17",
           "forks": 1791,
           "stars": 16149
@@ -41557,14 +41472,9 @@
       "first_seen": "2026-08-25",
       "full_name": "microsoft/RD-Agent",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 781261349,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2053,
-          "stars": 15388
-        },
         {
           "date": "2026-11-17",
           "forks": 2054,
@@ -41609,6 +41519,11 @@
           "date": "2026-12-20",
           "forks": 2152,
           "stars": 15821
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2156,
+          "stars": 15834
         }
       ]
     },
@@ -41617,7 +41532,7 @@
       "first_seen": "2026-08-13",
       "full_name": "firecrawl/firecrawl",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 787076358,
       "snapshots": [
         {
@@ -41699,6 +41614,11 @@
           "date": "2026-12-20",
           "forks": 11688,
           "stars": 222009
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 11699,
+          "stars": 222366
         }
       ]
     },
@@ -41782,14 +41702,9 @@
       "first_seen": "2026-08-13",
       "full_name": "unclecode/crawl4ai",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 798201435,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 9118,
-          "stars": 87406
-        },
         {
           "date": "2026-11-17",
           "forks": 9122,
@@ -41919,6 +41834,11 @@
           "date": "2026-12-20",
           "forks": 9339,
           "stars": 89194
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 9352,
+          "stars": 89243
         }
       ]
     },
@@ -41927,7 +41847,7 @@
       "first_seen": "2026-11-27",
       "full_name": "chromedp/chromedp",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 79921099,
       "snapshots": [
         {
@@ -41964,6 +41884,11 @@
           "date": "2026-12-20",
           "forks": 889,
           "stars": 13419
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 889,
+          "stars": 13418
         }
       ]
     },
@@ -41972,14 +41897,9 @@
       "first_seen": "2026-08-25",
       "full_name": "arendst/Tasmota",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 80286288,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 5216,
-          "stars": 24990
-        },
         {
           "date": "2026-11-17",
           "forks": 5216,
@@ -42064,6 +41984,11 @@
           "date": "2026-12-20",
           "forks": 5250,
           "stars": 25094
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 5251,
+          "stars": 25096
         }
       ]
     },
@@ -42075,11 +42000,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 805155266,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 5231,
-          "stars": 53549
-        },
         {
           "date": "2026-11-17",
           "forks": 5230,
@@ -42147,7 +42067,7 @@
       "first_seen": "2026-12-16",
       "full_name": "darrenburns/posting",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 806285077,
       "snapshots": [
         {
@@ -42174,6 +42094,11 @@
           "date": "2026-12-20",
           "forks": 297,
           "stars": 12701
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 297,
+          "stars": 12704
         }
       ]
     },
@@ -42185,11 +42110,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 812044182,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1800,
-          "stars": 16884
-        },
         {
           "date": "2026-11-17",
           "forks": 1801,
@@ -42250,11 +42170,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 817326197,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2297,
-          "stars": 22391
-        },
         {
           "date": "2026-11-17",
           "forks": 2297,
@@ -42466,11 +42381,6 @@
       "repo_id": 824874689,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 7927,
-          "stars": 71665
-        },
-        {
           "date": "2026-11-17",
           "forks": 7938,
           "stars": 71696
@@ -42575,11 +42485,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 828119367,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1646,
-          "stars": 29279
-        },
         {
           "date": "2026-11-17",
           "forks": 1646,
@@ -42842,14 +42747,9 @@
       "first_seen": "2026-08-13",
       "full_name": "feder-cr/Jobs_Applier_AI_Agent",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 837911756,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4758,
-          "stars": 32546
-        },
         {
           "date": "2026-11-17",
           "forks": 4757,
@@ -42974,6 +42874,11 @@
           "date": "2026-12-20",
           "forks": 4800,
           "stars": 32892
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 4800,
+          "stars": 32900
         }
       ]
     },
@@ -43070,11 +42975,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 839037098,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3101,
-          "stars": 29535
-        },
         {
           "date": "2026-11-17",
           "forks": 3105,
@@ -43197,26 +43097,6 @@
         }
       ]
     },
-    "844738531": {
-      "feature_count": 0,
-      "first_seen": "2026-10-23",
-      "full_name": "instantdb/instant",
-      "last_featured": null,
-      "last_seen": "2026-11-20",
-      "repo_id": 844738531,
-      "snapshots": [
-        {
-          "date": "2026-11-19",
-          "forks": 427,
-          "stars": 10582
-        },
-        {
-          "date": "2026-11-20",
-          "forks": 426,
-          "stars": 10581
-        }
-      ]
-    },
     "846698999": {
       "feature_count": 0,
       "first_seen": "2026-08-16",
@@ -43225,11 +43105,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 846698999,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 6592,
-          "stars": 56667
-        },
         {
           "date": "2026-11-17",
           "forks": 6604,
@@ -43311,11 +43186,6 @@
       "repo_id": 850267588,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 7914,
-          "stars": 33267
-        },
-        {
           "date": "2026-11-17",
           "forks": 7941,
           "stars": 33333
@@ -43386,11 +43256,6 @@
       "repo_id": 853189791,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 3449,
-          "stars": 38440
-        },
-        {
           "date": "2026-11-17",
           "forks": 3451,
           "stars": 38469
@@ -43460,11 +43325,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 854807707,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4197,
-          "stars": 24975
-        },
         {
           "date": "2026-11-17",
           "forks": 4195,
@@ -43546,11 +43406,6 @@
       "repo_id": 862584018,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 4134,
-          "stars": 24868
-        },
-        {
           "date": "2026-11-17",
           "forks": 4136,
           "stars": 24874
@@ -43617,14 +43472,9 @@
       "first_seen": "2026-08-13",
       "full_name": "huginn/huginn",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 8681349,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4358,
-          "stars": 50552
-        },
         {
           "date": "2026-11-17",
           "forks": 4356,
@@ -43744,6 +43594,11 @@
           "date": "2026-12-20",
           "forks": 4384,
           "stars": 50817
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 4389,
+          "stars": 50842
         }
       ]
     },
@@ -43812,14 +43667,9 @@
       "first_seen": "2026-08-19",
       "full_name": "D4Vinci/Scrapling",
       "last_featured": "2026-09-28",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 872119017,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 10770,
-          "stars": 103335
-        },
         {
           "date": "2026-11-17",
           "forks": 10815,
@@ -43934,6 +43784,11 @@
           "date": "2026-12-20",
           "forks": 11611,
           "stars": 109964
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 11623,
+          "stars": 110083
         }
       ]
     },
@@ -43945,11 +43800,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 881458615,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 13542,
-          "stars": 121123
-        },
         {
           "date": "2026-11-17",
           "forks": 13558,
@@ -44136,11 +43986,6 @@
       "repo_id": 896296825,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 2607,
-          "stars": 28544
-        },
-        {
           "date": "2026-11-17",
           "forks": 2617,
           "stars": 28596
@@ -44210,11 +44055,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 896335270,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 20057,
-          "stars": 97741
-        },
         {
           "date": "2026-11-17",
           "forks": 20156,
@@ -44350,11 +44190,6 @@
       "last_seen": "2026-12-18",
       "repo_id": 89822531,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3885,
-          "stars": 29861
-        },
         {
           "date": "2026-11-17",
           "forks": 3880,
@@ -44497,14 +44332,9 @@
       "first_seen": "2026-08-25",
       "full_name": "puppeteer/puppeteer",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 90796663,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 9606,
-          "stars": 95844
-        },
         {
           "date": "2026-11-17",
           "forks": 9607,
@@ -44589,6 +44419,11 @@
           "date": "2026-12-20",
           "forks": 9583,
           "stars": 95975
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 9582,
+          "stars": 95979
         }
       ]
     },
@@ -44612,14 +44447,9 @@
       "first_seen": "2026-08-19",
       "full_name": "nanobrowser/nanobrowser",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 910418754,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1537,
-          "stars": 14315
-        },
         {
           "date": "2026-11-18",
           "forks": 1541,
@@ -44724,6 +44554,11 @@
           "date": "2026-12-20",
           "forks": 1586,
           "stars": 14611
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1584,
+          "stars": 14622
         }
       ]
     },
@@ -44782,14 +44617,9 @@
       "first_seen": "2026-10-05",
       "full_name": "apify/apify-mcp-server",
       "last_featured": "2026-10-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 911256711,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 458,
-          "stars": 16421
-        },
         {
           "date": "2026-11-17",
           "forks": 461,
@@ -44949,6 +44779,11 @@
           "date": "2026-12-20",
           "forks": 557,
           "stars": 21638
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 558,
+          "stars": 21757
         }
       ]
     },
@@ -44957,14 +44792,9 @@
       "first_seen": "2026-08-16",
       "full_name": "simstudioai/sim",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 912559512,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3910,
-          "stars": 30145
-        },
         {
           "date": "2026-11-17",
           "forks": 3912,
@@ -45089,6 +44919,11 @@
           "date": "2026-12-20",
           "forks": 3962,
           "stars": 30334
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3963,
+          "stars": 30335
         }
       ]
     },
@@ -45157,14 +44992,9 @@
       "first_seen": "2026-08-25",
       "full_name": "ansible/awx",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 91594105,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3698,
-          "stars": 15626
-        },
         {
           "date": "2026-11-17",
           "forks": 3698,
@@ -45229,6 +45059,11 @@
           "date": "2026-12-20",
           "forks": 3704,
           "stars": 15691
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3703,
+          "stars": 15692
         }
       ]
     },
@@ -45297,14 +45132,9 @@
       "first_seen": "2026-08-21",
       "full_name": "coleam00/Archon",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 929121414,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3532,
-          "stars": 23925
-        },
         {
           "date": "2026-11-17",
           "forks": 3535,
@@ -45409,6 +45239,11 @@
           "date": "2026-12-20",
           "forks": 3546,
           "stars": 24160
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3544,
+          "stars": 24166
         }
       ]
     },
@@ -45420,11 +45255,6 @@
       "last_seen": "2026-12-17",
       "repo_id": 931892749,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1288,
-          "stars": 16213
-        },
         {
           "date": "2026-11-17",
           "forks": 1288,
@@ -45490,11 +45320,6 @@
       "last_seen": "2026-12-19",
       "repo_id": 931950959,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2412,
-          "stars": 22119
-        },
         {
           "date": "2026-11-17",
           "forks": 2417,
@@ -45606,11 +45431,6 @@
       "repo_id": 933701586,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 1895,
-          "stars": 16749
-        },
-        {
           "date": "2026-11-17",
           "forks": 1896,
           "stars": 16752
@@ -45675,11 +45495,6 @@
       "last_seen": "2026-12-20",
       "repo_id": 937253475,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 25012,
-          "stars": 155796
-        },
         {
           "date": "2026-11-17",
           "forks": 25013,
@@ -45775,11 +45590,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 937970237,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 4680,
-          "stars": 27982
-        },
         {
           "date": "2026-11-17",
           "forks": 4706,
@@ -45907,14 +45717,9 @@
       "first_seen": "2026-08-25",
       "full_name": "camel-ai/owl",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 942114501,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2285,
-          "stars": 20196
-        },
         {
           "date": "2026-11-17",
           "forks": 2285,
@@ -46014,6 +45819,11 @@
           "date": "2026-12-20",
           "forks": 2283,
           "stars": 20204
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2284,
+          "stars": 20204
         }
       ]
     },
@@ -46025,11 +45835,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 942771284,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 5356,
-          "stars": 34499
-        },
         {
           "date": "2026-11-17",
           "forks": 5362,
@@ -46101,11 +45906,6 @@
       "repo_id": 944414751,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 3154,
-          "stars": 34542
-        },
-        {
           "date": "2026-11-17",
           "forks": 3169,
           "stars": 34685
@@ -46175,11 +45975,6 @@
       "last_seen": "2026-12-16",
       "repo_id": 946087422,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3363,
-          "stars": 28006
-        },
         {
           "date": "2026-11-17",
           "forks": 3364,
@@ -46256,11 +46051,6 @@
       "repo_id": 946380199,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 5062,
-          "stars": 30701
-        },
-        {
           "date": "2026-11-17",
           "forks": 5066,
           "stars": 30727
@@ -46331,11 +46121,6 @@
       "repo_id": 950564038,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 1636,
-          "stars": 15994
-        },
-        {
           "date": "2026-11-17",
           "forks": 1637,
           "stars": 16019
@@ -46390,11 +46175,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 952688112,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3442,
-          "stars": 39695
-        },
         {
           "date": "2026-11-17",
           "forks": 3449,
@@ -46466,11 +46246,6 @@
       "repo_id": 953521037,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 3836,
-          "stars": 36974
-        },
-        {
           "date": "2026-11-17",
           "forks": 3838,
           "stars": 37006
@@ -46541,11 +46316,6 @@
       "repo_id": 953683578,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 2145,
-          "stars": 31413
-        },
-        {
           "date": "2026-11-17",
           "forks": 2145,
           "stars": 31457
@@ -46615,11 +46385,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 955620917,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3257,
-          "stars": 64881
-        },
         {
           "date": "2026-11-17",
           "forks": 3263,
@@ -46801,11 +46566,6 @@
       "repo_id": 960665821,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 5691,
-          "stars": 17656
-        },
-        {
           "date": "2026-11-17",
           "forks": 5689,
           "stars": 17664
@@ -46865,11 +46625,6 @@
       "last_seen": "2026-12-16",
       "repo_id": 965415649,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 21479,
-          "stars": 135417
-        },
         {
           "date": "2026-11-17",
           "forks": 21496,
@@ -47086,11 +46841,6 @@
       "repo_id": 975734319,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 30758,
-          "stars": 227068
-        },
-        {
           "date": "2026-11-17",
           "forks": 30805,
           "stars": 227368
@@ -47162,14 +46912,9 @@
       "first_seen": "2026-11-15",
       "full_name": "ag-ui-protocol/ag-ui",
       "last_featured": null,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-21",
       "repo_id": 979392131,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1822,
-          "stars": 17945
-        },
         {
           "date": "2026-11-17",
           "forks": 1985,
@@ -47254,6 +46999,11 @@
           "date": "2026-12-04",
           "forks": 2054,
           "stars": 22598
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 2065,
+          "stars": 23354
         }
       ]
     },
@@ -47265,11 +47015,6 @@
       "last_seen": "2026-12-20",
       "repo_id": 983246568,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2194,
-          "stars": 16846
-        },
         {
           "date": "2026-11-17",
           "forks": 2193,
@@ -47372,14 +47117,9 @@
       "first_seen": "2026-10-01",
       "full_name": "browseros-ai/BrowserOS",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 985839104,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 1545,
-          "stars": 14356
-        },
         {
           "date": "2026-11-17",
           "forks": 1550,
@@ -47449,6 +47189,11 @@
           "date": "2026-12-20",
           "forks": 1614,
           "stars": 14742
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 1616,
+          "stars": 14763
         }
       ]
     },
@@ -47460,11 +47205,6 @@
       "last_seen": "2026-12-20",
       "repo_id": 987670088,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 2368,
-          "stars": 29100
-        },
         {
           "date": "2026-11-17",
           "forks": 2371,
@@ -47590,11 +47330,6 @@
       "repo_id": 995029641,
       "snapshots": [
         {
-          "date": "2026-11-16",
-          "forks": 9648,
-          "stars": 81821
-        },
-        {
           "date": "2026-11-17",
           "forks": 9658,
           "stars": 81895
@@ -47676,7 +47411,7 @@
       "first_seen": "2026-12-16",
       "full_name": "BitterSecurity/Decepticon",
       "last_featured": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "repo_id": 997390194,
       "snapshots": [
         {
@@ -47703,6 +47438,11 @@
           "date": "2026-12-20",
           "forks": 3448,
           "stars": 20582
+        },
+        {
+          "date": "2026-12-21",
+          "forks": 3555,
+          "stars": 21137
         }
       ]
     },
@@ -47714,11 +47454,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 997737944,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 13576,
-          "stars": 104385
-        },
         {
           "date": "2026-11-17",
           "forks": 13584,
@@ -47789,11 +47524,6 @@
       "last_seen": "2026-12-14",
       "repo_id": 997890921,
       "snapshots": [
-        {
-          "date": "2026-11-16",
-          "forks": 3677,
-          "stars": 23257
-        },
         {
           "date": "2026-11-17",
           "forks": 3677,

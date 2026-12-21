@@ -10059,10 +10059,10 @@
       ]
     },
     "1212503250": {
-      "feature_count": 2,
+      "feature_count": 3,
       "first_seen": "2026-08-13",
       "full_name": "citrolabs/ego-lite",
-      "last_featured": "2026-10-26",
+      "last_featured": "2026-12-21",
       "last_seen": "2026-12-21",
       "repo_id": 1212503250,
       "snapshots": [
@@ -24366,10 +24366,10 @@
       ]
     },
     "1385896447": {
-      "feature_count": 1,
+      "feature_count": 2,
       "first_seen": "2026-10-13",
       "full_name": "Ebony-Vinyl/dsh-our-free-model",
-      "last_featured": "2026-10-26",
+      "last_featured": "2026-12-21",
       "last_seen": "2026-12-21",
       "repo_id": 1385896447,
       "snapshots": [
@@ -27316,10 +27316,10 @@
       ]
     },
     "1415551131": {
-      "feature_count": 0,
+      "feature_count": 1,
       "first_seen": "2026-12-13",
       "full_name": "Ray-lea/Argus",
-      "last_featured": null,
+      "last_featured": "2026-12-21",
       "last_seen": "2026-12-21",
       "repo_id": 1415551131,
       "snapshots": [
@@ -30971,10 +30971,10 @@
       ]
     },
     "1481116531": {
-      "feature_count": 0,
+      "feature_count": 1,
       "first_seen": "2026-12-12",
       "full_name": "wrong-nebula/sculta",
-      "last_featured": null,
+      "last_featured": "2026-12-21",
       "last_seen": "2026-12-21",
       "repo_id": 1481116531,
       "snapshots": [
@@ -31126,10 +31126,10 @@
       ]
     },
     "1497050842": {
-      "feature_count": 0,
+      "feature_count": 1,
       "first_seen": "2026-12-19",
       "full_name": "walidboulanouar/freefall",
-      "last_featured": null,
+      "last_featured": "2026-12-21",
       "last_seen": "2026-12-21",
       "repo_id": 1497050842,
       "snapshots": [
@@ -31151,10 +31151,10 @@
       ]
     },
     "1500835946": {
-      "feature_count": 0,
+      "feature_count": 1,
       "first_seen": "2026-12-20",
       "full_name": "anthropics/rattle",
-      "last_featured": null,
+      "last_featured": "2026-12-21",
       "last_seen": "2026-12-21",
       "repo_id": 1500835946,
       "snapshots": [
@@ -31169,6 +31169,15 @@
           "stars": 25844
         }
       ]
+    },
+    "1503277210": {
+      "feature_count": 1,
+      "first_seen": "2026-12-21",
+      "full_name": "the-shop/mitnc",
+      "last_featured": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "repo_id": 1503277210,
+      "snapshots": []
     },
     "152572186": {
       "feature_count": 0,
